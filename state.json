@@ -136,8 +136,14 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "linebacker titulaire (Bobby Okereke, pied, rapport précédent)",
+     "pos": "linebacker titulaire (Bobby Okereke, pied)",
      "gp": 7
+    },
+    {
+     "tier": "titulaire",
+     "pos": "edge rusher titulaire (Patrick Jones II, cheville)",
+     "lane": "pass",
+     "gp": 8
     },
     {
      "tier": "elite",
@@ -197,20 +203,14 @@
      "why": "genou"
     },
     {
-     "name": "Patrick Jones II",
-     "pos": "edge rusher",
-     "etat": "absent à l’entraînement",
-     "why": "cheville"
-    },
-    {
      "name": "Tetairoa McMillan",
      "pos": "receveur",
      "etat": "entraînement limité",
      "why": "pied"
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 11
+   "injReport": "final",
+   "injWeek": 12
   },
   "Chicago Bears": {
    "defAbsences": [
@@ -908,8 +908,8 @@
     {
      "name": "Andru Phillips",
      "pos": "cornerback",
-     "etat": "entraînement limité",
-     "why": "maladie"
+     "etat": "incertain pour le match",
+     "why": "cou"
     },
     {
      "name": "Abdul Carter",
@@ -922,24 +922,24 @@
    "injWeek": 12
   },
   "New York Jets": {
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "receveur titulaire (Omar Cooper Jr., cheville)",
-     "lane": "pass",
-     "gp": 6
-    }
-   ],
    "defAbsences": [
     {
      "tier": "rotation",
-     "pos": "défenseur de ligne titulaire (David Onyemata, IR)",
+     "pos": "défenseur de ligne titulaire (David Onyemata, abdomen)",
      "gp": 2
     },
     {
      "tier": "rotation",
      "pos": "défenseur de ligne titulaire (T'Vondre Sweat, IR)",
      "gp": 7
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "rotation",
+     "pos": "receveur titulaire (Omar Cooper Jr., cheville)",
+     "lane": "pass",
+     "gp": 6
     }
    ],
    "watch": [
@@ -1096,8 +1096,14 @@
    "defAbsences": [
     {
      "tier": "elite",
-     "pos": "safety titulaire (Antoine Winfield Jr., cheville, rapport précédent)",
+     "pos": "safety titulaire (Antoine Winfield Jr., cheville)",
      "gp": 6
+    },
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Benjamin Morrison, ischio-jambiers)",
+     "lane": "pass",
+     "gp": 4
     },
     {
      "tier": "titulaire",
@@ -1117,18 +1123,12 @@
     {
      "name": "SirVocea Dennis",
      "pos": "linebacker",
-     "etat": "entraînement limité",
+     "etat": "incertain pour le match",
      "why": "dos"
-    },
-    {
-     "name": "Benjamin Morrison",
-     "pos": "cornerback",
-     "etat": "absent à l’entraînement",
-     "why": "ischio-jambiers"
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 11
+   "injReport": "final",
+   "injWeek": 12
   },
   "Tennessee Titans": {
    "defAbsences": [
@@ -3769,7 +3769,7 @@
    "pAway": 0.2514,
    "expHome": 29,
    "expAway": 20,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 8.54,
    "frozen": false
   },
@@ -3782,7 +3782,7 @@
    "pAway": 0.2569,
    "expHome": 29,
    "expAway": 21,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 8.32,
    "frozen": false
   },
@@ -3795,7 +3795,7 @@
    "pAway": 0.5044,
    "expHome": 24,
    "expAway": 24,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": -0.21,
    "frozen": false
   },
@@ -3808,7 +3808,7 @@
    "pAway": 0.6854,
    "expHome": 17,
    "expAway": 23,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": -6.28,
    "frozen": false
   },
@@ -3821,7 +3821,7 @@
    "pAway": 0.2709,
    "expHome": 20,
    "expAway": 12,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 7.77,
    "frozen": false
   },
@@ -3834,7 +3834,7 @@
    "pAway": 0.0786,
    "expHome": 31,
    "expAway": 13,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 18.02,
    "frozen": false
   },
@@ -3847,7 +3847,7 @@
    "pAway": 0.5794,
    "expHome": 15,
    "expAway": 18,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": -2.64,
    "frozen": false
   },
@@ -3860,7 +3860,7 @@
    "pAway": 0.6128,
    "expHome": 21,
    "expAway": 25,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": -3.75,
    "frozen": false
   },
@@ -3873,7 +3873,7 @@
    "pAway": 0.4911,
    "expHome": 19,
    "expAway": 18,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 0.22,
    "frozen": false
   },
@@ -3886,7 +3886,7 @@
    "pAway": 0.3802,
    "expHome": 26,
    "expAway": 23,
-   "computedAt": "2026-11-29T01:52:14Z",
+   "computedAt": "2026-11-29T11:29:53Z",
    "spread": 3.85,
    "frozen": false
   },
@@ -3895,12 +3895,12 @@
    "home": "Tampa Bay Buccaneers",
    "away": "Carolina Panthers",
    "kickoff": "2026-12-01T01:15:00Z",
-   "pHome": 0.6399,
-   "pAway": 0.3561,
-   "expHome": 28,
-   "expAway": 23,
-   "computedAt": "2026-11-29T01:52:14Z",
-   "spread": 4.68,
+   "pHome": 0.6429,
+   "pAway": 0.3531,
+   "expHome": 29,
+   "expAway": 24,
+   "computedAt": "2026-11-29T11:29:53Z",
+   "spread": 4.78,
    "frozen": false
   }
  }
