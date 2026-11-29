@@ -16,7 +16,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde gauche titulaire (Jon Gaines II, cheville)",
+     "pos": "garde droit titulaire (Jon Gaines II, cheville)",
      "lane": "line",
      "gp": 4
     },
@@ -69,7 +69,8 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "safety titulaire (Billy Bowman Jr., ischio-jambiers)",
+     "pos": "cornerback titulaire (Billy Bowman Jr., ischio-jambiers)",
+     "lane": "pass",
      "gp": 5
     },
     {
@@ -110,7 +111,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "garde gauche titulaire (Olaivavega Ioane, main)",
+     "pos": "garde droit titulaire (Olaivavega Ioane, main)",
      "lane": "line",
      "gp": 10
     },
@@ -266,7 +267,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde gauche titulaire (Dalton Risner, genou)",
+     "pos": "garde droit titulaire (Dalton Risner, genou)",
      "lane": "line",
      "gp": 9
     }
@@ -291,7 +292,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde gauche titulaire (Tyler Booker, cheville, rapport précédent)",
+     "pos": "garde droit titulaire (Tyler Booker, cheville, rapport précédent)",
      "lane": "line",
      "gp": 10
     }
@@ -366,7 +367,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "centre titulaire (Keylan Rutledge, cou)",
+     "pos": "garde gauche titulaire (Keylan Rutledge, cou)",
      "lane": "line",
      "gp": 9
     }
@@ -409,7 +410,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Jalen Travis, genou)",
+     "pos": "ailier droit titulaire (Jalen Travis, genou)",
      "lane": "line",
      "gp": 9
     }
@@ -484,9 +485,15 @@
     },
     {
      "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Jaylon Moore, cheville, rapport précédent)",
+     "pos": "ailier droit titulaire (Jaylon Moore, cheville, rapport précédent)",
      "lane": "line",
      "gp": 7
+    },
+    {
+     "tier": "titulaire",
+     "pos": "ailier gauche titulaire (Josh Simmons, IR)",
+     "lane": "line",
+     "gp": 0
     }
    ],
    "defAbsences": [
@@ -516,7 +523,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde droit titulaire (Coleman Shelton, ischio-jambiers, rapport précédent)",
+     "pos": "centre titulaire (Coleman Shelton, ischio-jambiers, rapport précédent)",
      "lane": "line",
      "gp": 10
     },
@@ -619,7 +626,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "garde droit titulaire (Jackson Powers-Johnson, tendon d’Achille)",
+     "pos": "centre titulaire (Jackson Powers-Johnson, tendon d’Achille)",
      "lane": "line",
      "gp": 4
     }
@@ -788,7 +795,7 @@
     },
     {
      "name": "Walter Rouse",
-     "pos": "ailier gauche",
+     "pos": "garde gauche",
      "etat": "incertain pour le match",
      "why": "commotion"
     }
@@ -832,13 +839,13 @@
     },
     {
      "name": "Asim Richards",
-     "pos": "garde gauche",
+     "pos": "ailier gauche",
      "etat": "incertain pour le match",
      "why": "genou"
     },
     {
      "name": "Taliese Fuaga",
-     "pos": "ailier gauche",
+     "pos": "ailier droit",
      "etat": "incertain pour le match",
      "why": "genou"
     }
@@ -1048,7 +1055,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Colton McKivitz, IR)",
+     "pos": "ailier droit titulaire (Colton McKivitz, IR)",
      "lane": "line",
      "gp": 10
     }
@@ -3771,7 +3778,7 @@
    "expAway": 20,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": 8.54,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_BAL_HOU": {
    "week": 12,
@@ -3784,7 +3791,7 @@
    "expAway": 21,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": 8.32,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_NYG_IND": {
    "week": 12,
@@ -3797,7 +3804,7 @@
    "expAway": 24,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": -0.21,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_NYJ_MIA": {
    "week": 12,
@@ -3810,7 +3817,7 @@
    "expAway": 23,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": -6.28,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_ATL_MIN": {
    "week": 12,
@@ -3823,7 +3830,7 @@
    "expAway": 12,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": 7.77,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_TEN_JAX": {
    "week": 12,
@@ -3836,7 +3843,7 @@
    "expAway": 13,
    "computedAt": "2026-11-29T11:29:53Z",
    "spread": 18.02,
-   "frozen": false
+   "frozen": true
   },
   "2026_12_NE_LAC": {
    "week": 12,
@@ -3847,7 +3854,7 @@
    "pAway": 0.5794,
    "expHome": 15,
    "expAway": 18,
-   "computedAt": "2026-11-29T11:29:53Z",
+   "computedAt": "2026-11-29T19:56:00Z",
    "spread": -2.64,
    "frozen": false
   },
@@ -3860,7 +3867,7 @@
    "pAway": 0.6128,
    "expHome": 21,
    "expAway": 25,
-   "computedAt": "2026-11-29T11:29:53Z",
+   "computedAt": "2026-11-29T19:56:00Z",
    "spread": -3.75,
    "frozen": false
   },
@@ -3873,7 +3880,7 @@
    "pAway": 0.4911,
    "expHome": 19,
    "expAway": 18,
-   "computedAt": "2026-11-29T11:29:53Z",
+   "computedAt": "2026-11-29T19:56:00Z",
    "spread": 0.22,
    "frozen": false
   },
@@ -3886,7 +3893,7 @@
    "pAway": 0.3802,
    "expHome": 26,
    "expAway": 23,
-   "computedAt": "2026-11-29T11:29:53Z",
+   "computedAt": "2026-11-29T19:56:00Z",
    "spread": 3.85,
    "frozen": false
   },
@@ -3899,7 +3906,7 @@
    "pAway": 0.3531,
    "expHome": 29,
    "expAway": 24,
-   "computedAt": "2026-11-29T11:29:53Z",
+   "computedAt": "2026-11-29T19:56:00Z",
    "spread": 4.78,
    "frozen": false
   }
