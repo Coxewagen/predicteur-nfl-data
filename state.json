@@ -253,12 +253,6 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "receveur titulaire (Andrei Iosivas, IR)",
-     "lane": "pass",
-     "gp": 2
-    },
-    {
-     "tier": "titulaire",
      "pos": "garde droit titulaire (Dalton Risner, genou, rapport précédent)",
      "lane": "line",
      "gp": 9
@@ -371,12 +365,6 @@
      "tier": "titulaire",
      "pos": "linebacker titulaire (Akeem Davis-Gaither, IR)",
      "gp": 8
-    },
-    {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (Cam Taylor-Britt, IR)",
-     "lane": "pass",
-     "gp": 6
     },
     {
      "tier": "rotation",
@@ -563,33 +551,19 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "défenseur de ligne titulaire (Adam Butler, commotion)",
+     "pos": "défenseur de ligne titulaire (Adam Butler, commotion, rapport précédent)",
      "gp": 11
     }
    ],
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "centre titulaire (Jackson Powers-Johnson, tendon d’Achille)",
+     "pos": "centre titulaire (Jackson Powers-Johnson, tendon d’Achille, rapport précédent)",
      "lane": "line",
      "gp": 4
     }
    ],
-   "watch": [
-    {
-     "name": "Darrell Luter Jr.",
-     "pos": "cornerback",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    },
-    {
-     "name": "Brock Bowers",
-     "pos": "tight end",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 12
   },
   "Miami Dolphins": {
@@ -701,9 +675,9 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde droit titulaire (Alijah Vera-Tucker, IR)",
+     "pos": "garde droit titulaire (Mike Onwenu, IR)",
      "lane": "line",
-     "gp": 6
+     "gp": 2
     }
    ],
    "qbOut": true,
@@ -808,11 +782,6 @@
      "tier": "rotation",
      "pos": "défenseur de ligne titulaire (David Onyemata, abdomen, rapport précédent)",
      "gp": 2
-    },
-    {
-     "tier": "rotation",
-     "pos": "défenseur de ligne titulaire (T'Vondre Sweat, IR)",
-     "gp": 7
     }
    ],
    "offAbsences": [
@@ -1152,27 +1121,7 @@
      "gp": 0
     }
    ],
-   "watch": [
-    {
-     "name": "Isaiah McGuire",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "mollet"
-    },
-    {
-     "name": "Denzel Boston",
-     "pos": "receveur",
-     "etat": "incertain pour le match",
-     "why": "quadriceps"
-    },
-    {
-     "name": "Austin Barber",
-     "pos": "garde droit",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 12
   },
   "Buffalo Bills": {
@@ -3752,7 +3701,10 @@
    "expAway": 23,
    "computedAt": "2026-11-29T19:56:00Z",
    "spread": 3.85,
-   "frozen": true
+   "frozen": true,
+   "homeScore": 13,
+   "awayScore": 16,
+   "correct": false
   },
   "2026_12_CAR_TB": {
    "week": 12,
@@ -3763,7 +3715,7 @@
    "pAway": 0.3531,
    "expHome": 29,
    "expAway": 24,
-   "computedAt": "2026-11-30T02:26:32Z",
+   "computedAt": "2026-11-30T12:56:36Z",
    "spread": 4.78,
    "frozen": false
   }
