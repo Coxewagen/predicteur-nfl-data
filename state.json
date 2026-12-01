@@ -129,12 +129,12 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "linebacker titulaire (Bobby Okereke, pied)",
+     "pos": "linebacker titulaire (Bobby Okereke, pied, rapport précédent)",
      "gp": 7
     },
     {
      "tier": "titulaire",
-     "pos": "edge rusher titulaire (Patrick Jones II, cheville)",
+     "pos": "edge rusher titulaire (Patrick Jones II, cheville, rapport précédent)",
      "lane": "pass",
      "gp": 8
     },
@@ -182,27 +182,7 @@
      "gp": 0
     }
    ],
-   "watch": [
-    {
-     "name": "Jaelan Phillips",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    },
-    {
-     "name": "Tommy Tremble",
-     "pos": "tight end",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "pied"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 12
   },
   "Chicago Bears": {
@@ -910,12 +890,12 @@
    "defAbsences": [
     {
      "tier": "elite",
-     "pos": "safety titulaire (Antoine Winfield Jr., cheville)",
+     "pos": "safety titulaire (Antoine Winfield Jr., cheville, rapport précédent)",
      "gp": 6
     },
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Benjamin Morrison, ischio-jambiers)",
+     "pos": "cornerback titulaire (Benjamin Morrison, ischio-jambiers, rapport précédent)",
      "lane": "pass",
      "gp": 4
     },
@@ -933,15 +913,7 @@
      "gp": 2
     }
    ],
-   "watch": [
-    {
-     "name": "SirVocea Dennis",
-     "pos": "linebacker",
-     "etat": "incertain pour le match",
-     "why": "dos"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 12
   },
   "Tennessee Titans": {
@@ -3717,6 +3689,191 @@
    "expAway": 24,
    "computedAt": "2026-11-30T12:56:36Z",
    "spread": 4.78,
+   "frozen": true,
+   "homeScore": 20,
+   "awayScore": 38,
+   "correct": false
+  },
+  "2026_13_KC_LA": {
+   "week": 13,
+   "home": "Los Angeles Rams",
+   "away": "Kansas City Chiefs",
+   "kickoff": "2026-12-04T01:15:00Z",
+   "pHome": 0.5226,
+   "pAway": 0.4734,
+   "expHome": 19,
+   "expAway": 18,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 0.79,
+   "frozen": false
+  },
+  "2026_13_DET_ATL": {
+   "week": 13,
+   "home": "Atlanta Falcons",
+   "away": "Detroit Lions",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.2749,
+   "pAway": 0.7211,
+   "expHome": 22,
+   "expAway": 29,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -7.61,
+   "frozen": false
+  },
+  "2026_13_JAX_CHI": {
+   "week": 13,
+   "home": "Chicago Bears",
+   "away": "Jacksonville Jaguars",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.4675,
+   "pAway": 0.5285,
+   "expHome": 23,
+   "expAway": 24,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -0.98,
+   "frozen": false
+  },
+  "2026_13_CIN_CLE": {
+   "week": 13,
+   "home": "Cleveland Browns",
+   "away": "Cincinnati Bengals",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.3241,
+   "pAway": 0.6719,
+   "expHome": 19,
+   "expAway": 25,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -5.8,
+   "frozen": false
+  },
+  "2026_13_GB_NO": {
+   "week": 13,
+   "home": "New Orleans Saints",
+   "away": "Green Bay Packers",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.4542,
+   "pAway": 0.5418,
+   "expHome": 21,
+   "expAway": 22,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -1.42,
+   "frozen": false
+  },
+  "2026_13_SF_NYG": {
+   "week": 13,
+   "home": "New York Giants",
+   "away": "San Francisco 49ers",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.4127,
+   "pAway": 0.5833,
+   "expHome": 22,
+   "expAway": 24,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -2.77,
+   "frozen": false
+  },
+  "2026_13_LAC_TB": {
+   "week": 13,
+   "home": "Tampa Bay Buccaneers",
+   "away": "Los Angeles Chargers",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.8182,
+   "pAway": 0.1778,
+   "expHome": 27,
+   "expAway": 15,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 11.78,
+   "frozen": false
+  },
+  "2026_13_WAS_TEN": {
+   "week": 13,
+   "home": "Tennessee Titans",
+   "away": "Washington Commanders",
+   "kickoff": "2026-12-06T18:00:00Z",
+   "pHome": 0.3107,
+   "pAway": 0.6853,
+   "expHome": 20,
+   "expAway": 27,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -6.28,
+   "frozen": false
+  },
+  "2026_13_PHI_ARI": {
+   "week": 13,
+   "home": "Arizona Cardinals",
+   "away": "Philadelphia Eagles",
+   "kickoff": "2026-12-06T21:05:00Z",
+   "pHome": 0.4677,
+   "pAway": 0.5283,
+   "expHome": 21,
+   "expAway": 22,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -0.98,
+   "frozen": false
+  },
+  "2026_13_MIA_DEN": {
+   "week": 13,
+   "home": "Denver Broncos",
+   "away": "Miami Dolphins",
+   "kickoff": "2026-12-06T21:05:00Z",
+   "pHome": 0.8641,
+   "pAway": 0.1319,
+   "expHome": 27,
+   "expAway": 12,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 14.25,
+   "frozen": false
+  },
+  "2026_13_CAR_MIN": {
+   "week": 13,
+   "home": "Minnesota Vikings",
+   "away": "Carolina Panthers",
+   "kickoff": "2026-12-06T21:25:00Z",
+   "pHome": 0.6297,
+   "pAway": 0.3663,
+   "expHome": 24,
+   "expAway": 19,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 4.33,
+   "frozen": false
+  },
+  "2026_13_BUF_NE": {
+   "week": 13,
+   "home": "New England Patriots",
+   "away": "Buffalo Bills",
+   "kickoff": "2026-12-06T21:25:00Z",
+   "pHome": 0.2863,
+   "pAway": 0.7097,
+   "expHome": 19,
+   "expAway": 26,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": -7.18,
+   "frozen": false
+  },
+  "2026_13_HOU_PIT": {
+   "week": 13,
+   "home": "Pittsburgh Steelers",
+   "away": "Houston Texans",
+   "kickoff": "2026-12-07T01:20:00Z",
+   "pHome": 0.5722,
+   "pAway": 0.4238,
+   "expHome": 24,
+   "expAway": 22,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 2.4,
+   "frozen": false
+  },
+  "2026_13_DAL_SEA": {
+   "week": 13,
+   "home": "Seattle Seahawks",
+   "away": "Dallas Cowboys",
+   "kickoff": "2026-12-08T01:15:00Z",
+   "pHome": 0.6991,
+   "pAway": 0.2969,
+   "expHome": 28,
+   "expAway": 21,
+   "computedAt": "2026-12-01T05:31:18Z",
+   "spread": 6.79,
    "frozen": false
   }
  }
