@@ -898,11 +898,6 @@
      "pos": "cornerback titulaire (Benjamin Morrison, ischio-jambiers, rapport précédent)",
      "lane": "pass",
      "gp": 4
-    },
-    {
-     "tier": "titulaire",
-     "pos": "linebacker titulaire (Christian Rozeboom, IR)",
-     "gp": 4
     }
    ],
    "offAbsences": [
@@ -3703,7 +3698,7 @@
    "pAway": 0.4734,
    "expHome": 19,
    "expAway": 18,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": 0.79,
    "frozen": false
   },
@@ -3716,7 +3711,7 @@
    "pAway": 0.7211,
    "expHome": 22,
    "expAway": 29,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -7.61,
    "frozen": false
   },
@@ -3729,7 +3724,7 @@
    "pAway": 0.5285,
    "expHome": 23,
    "expAway": 24,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -0.98,
    "frozen": false
   },
@@ -3742,7 +3737,7 @@
    "pAway": 0.6719,
    "expHome": 19,
    "expAway": 25,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -5.8,
    "frozen": false
   },
@@ -3755,7 +3750,7 @@
    "pAway": 0.5418,
    "expHome": 21,
    "expAway": 22,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -1.42,
    "frozen": false
   },
@@ -3768,7 +3763,7 @@
    "pAway": 0.5833,
    "expHome": 22,
    "expAway": 24,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -2.77,
    "frozen": false
   },
@@ -3777,12 +3772,12 @@
    "home": "Tampa Bay Buccaneers",
    "away": "Los Angeles Chargers",
    "kickoff": "2026-12-06T18:00:00Z",
-   "pHome": 0.8182,
-   "pAway": 0.1778,
+   "pHome": 0.8236,
+   "pAway": 0.1724,
    "expHome": 27,
    "expAway": 15,
-   "computedAt": "2026-12-01T05:31:18Z",
-   "spread": 11.78,
+   "computedAt": "2026-12-02T01:13:46Z",
+   "spread": 12.05,
    "frozen": false
   },
   "2026_13_WAS_TEN": {
@@ -3794,7 +3789,7 @@
    "pAway": 0.6853,
    "expHome": 20,
    "expAway": 27,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -6.28,
    "frozen": false
   },
@@ -3807,7 +3802,7 @@
    "pAway": 0.5283,
    "expHome": 21,
    "expAway": 22,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -0.98,
    "frozen": false
   },
@@ -3820,7 +3815,7 @@
    "pAway": 0.1319,
    "expHome": 27,
    "expAway": 12,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": 14.25,
    "frozen": false
   },
@@ -3829,12 +3824,12 @@
    "home": "Minnesota Vikings",
    "away": "Carolina Panthers",
    "kickoff": "2026-12-06T21:25:00Z",
-   "pHome": 0.6297,
-   "pAway": 0.3663,
+   "pHome": 0.6294,
+   "pAway": 0.3666,
    "expHome": 24,
    "expAway": 19,
-   "computedAt": "2026-12-01T05:31:18Z",
-   "spread": 4.33,
+   "computedAt": "2026-12-02T01:13:46Z",
+   "spread": 4.32,
    "frozen": false
   },
   "2026_13_BUF_NE": {
@@ -3846,7 +3841,7 @@
    "pAway": 0.7097,
    "expHome": 19,
    "expAway": 26,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": -7.18,
    "frozen": false
   },
@@ -3859,7 +3854,7 @@
    "pAway": 0.4238,
    "expHome": 24,
    "expAway": 22,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": 2.4,
    "frozen": false
   },
@@ -3872,7 +3867,7 @@
    "pAway": 0.2969,
    "expHome": 28,
    "expAway": 21,
-   "computedAt": "2026-12-01T05:31:18Z",
+   "computedAt": "2026-12-02T01:13:46Z",
    "spread": 6.79,
    "frozen": false
   }
