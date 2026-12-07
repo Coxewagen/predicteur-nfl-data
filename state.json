@@ -589,12 +589,6 @@
      "gp": 4
     },
     {
-     "tier": "titulaire",
-     "pos": "receveur titulaire (Romeo Doubs, IR)",
-     "lane": "pass",
-     "gp": 6
-    },
-    {
      "tier": "rotation",
      "pos": "tight end titulaire (Julian Hill, IR)",
      "gp": 0
@@ -674,8 +668,8 @@
    "qbName": "Jaxson Dart",
    "qbWhy": "IR",
    "qbReplacementTier": "standard",
-   "qbReplacementName": "Jameis Winston",
-   "qbReplacementStarts": 96,
+   "qbReplacementName": "J.J. McCarthy",
+   "qbReplacementStarts": 16,
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -736,8 +730,8 @@
    "qbName": "Jalen Hurts",
    "qbWhy": "IR",
    "qbReplacementTier": "limite",
-   "qbReplacementName": "Tanner McKee",
-   "qbReplacementStarts": 4,
+   "qbReplacementName": "Joe Milton III",
+   "qbReplacementStarts": 5,
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -813,14 +807,6 @@
      "gp": 4
     }
    ],
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "receveur titulaire (Jalen McMillan, IR)",
-     "lane": "pass",
-     "gp": 2
-    }
-   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -849,12 +835,6 @@
      "pos": "garde gauche titulaire (Peter Skoronski, IR)",
      "lane": "line",
      "gp": 8
-    },
-    {
-     "tier": "titulaire",
-     "pos": "garde droit titulaire (Fernando Carmona, IR)",
-     "lane": "line",
-     "gp": 3
     }
    ],
    "defAbsences": [
@@ -3908,7 +3888,7 @@
    "pAway": 0.2979,
    "expHome": 28,
    "expAway": 22,
-   "computedAt": "2026-12-07T06:18:34Z",
+   "computedAt": "2026-12-07T22:29:15Z",
    "spread": 6.75,
    "frozen": false
   }
