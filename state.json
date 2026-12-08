@@ -153,12 +153,12 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "tight end titulaire (Jake Ferguson, genou)",
+     "pos": "tight end titulaire (Jake Ferguson, genou, rapport précédent)",
      "gp": 9
     },
     {
      "tier": "titulaire",
-     "pos": "garde droit titulaire (TJ Bass, genou)",
+     "pos": "garde droit titulaire (TJ Bass, genou, rapport précédent)",
      "lane": "line",
      "gp": 7
     }
@@ -171,15 +171,7 @@
      "gp": 10
     }
    ],
-   "watch": [
-    {
-     "name": "Tyler Booker",
-     "pos": "garde droit",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 13
   },
   "Detroit Lions": {
@@ -739,26 +731,18 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "ailier droit titulaire (Abraham Lucas, cheville)",
+     "pos": "ailier droit titulaire (Abraham Lucas, cheville, rapport précédent)",
      "lane": "line",
      "gp": 10
     },
     {
      "tier": "titulaire",
-     "pos": "garde droit titulaire (Anthony Bradford, genou)",
+     "pos": "garde droit titulaire (Anthony Bradford, genou, rapport précédent)",
      "lane": "line",
      "gp": 5
     }
    ],
-   "watch": [
-    {
-     "name": "Cooper Kupp",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "hanche"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 13
   },
   "San Francisco 49ers": {
@@ -3890,6 +3874,204 @@
    "expAway": 22,
    "computedAt": "2026-12-07T22:29:15Z",
    "spread": 6.75,
+   "frozen": true,
+   "homeScore": 36,
+   "awayScore": 10,
+   "correct": true
+  },
+  "2026_14_MIN_NE": {
+   "week": 14,
+   "home": "New England Patriots",
+   "away": "Minnesota Vikings",
+   "kickoff": "2026-12-11T01:15:00Z",
+   "pHome": 0.3745,
+   "pAway": 0.6215,
+   "expHome": 17,
+   "expAway": 21,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -4.05,
+   "frozen": false
+  },
+  "2026_14_TB_BAL": {
+   "week": 14,
+   "home": "Baltimore Ravens",
+   "away": "Tampa Bay Buccaneers",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.4054,
+   "pAway": 0.5906,
+   "expHome": 22,
+   "expAway": 25,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -3.01,
+   "frozen": false
+  },
+  "2026_14_NO_CAR": {
+   "week": 14,
+   "home": "Carolina Panthers",
+   "away": "New Orleans Saints",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.6943,
+   "pAway": 0.3017,
+   "expHome": 27,
+   "expAway": 20,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 6.61,
+   "frozen": false
+  },
+  "2026_14_ATL_CLE": {
+   "week": 14,
+   "home": "Cleveland Browns",
+   "away": "Atlanta Falcons",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.6375,
+   "pAway": 0.3585,
+   "expHome": 21,
+   "expAway": 17,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 4.59,
+   "frozen": false
+  },
+  "2026_14_TEN_DET": {
+   "week": 14,
+   "home": "Detroit Lions",
+   "away": "Tennessee Titans",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.8649,
+   "pAway": 0.1311,
+   "expHome": 34,
+   "expAway": 19,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 14.3,
+   "frozen": false
+  },
+  "2026_14_CHI_MIA": {
+   "week": 14,
+   "home": "Miami Dolphins",
+   "away": "Chicago Bears",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.1279,
+   "pAway": 0.8681,
+   "expHome": 12,
+   "expAway": 27,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -14.49,
+   "frozen": false
+  },
+  "2026_14_DEN_NYJ": {
+   "week": 14,
+   "home": "New York Jets",
+   "away": "Denver Broncos",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.3887,
+   "pAway": 0.6073,
+   "expHome": 21,
+   "expAway": 24,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -3.57,
+   "frozen": false
+  },
+  "2026_14_IND_PHI": {
+   "week": 14,
+   "home": "Philadelphia Eagles",
+   "away": "Indianapolis Colts",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.5407,
+   "pAway": 0.4553,
+   "expHome": 24,
+   "expAway": 23,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 1.38,
+   "frozen": false
+  },
+  "2026_14_HOU_WAS": {
+   "week": 14,
+   "home": "Washington Commanders",
+   "away": "Houston Texans",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.4651,
+   "pAway": 0.5309,
+   "expHome": 24,
+   "expAway": 25,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -1.06,
+   "frozen": false
+  },
+  "2026_14_KC_CIN": {
+   "week": 14,
+   "home": "Cincinnati Bengals",
+   "away": "Kansas City Chiefs",
+   "kickoff": "2026-12-13T18:00:00Z",
+   "pHome": 0.5246,
+   "pAway": 0.4714,
+   "expHome": 21,
+   "expAway": 20,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 0.86,
+   "frozen": false
+  },
+  "2026_14_LAC_LV": {
+   "week": 14,
+   "home": "Las Vegas Raiders",
+   "away": "Los Angeles Chargers",
+   "kickoff": "2026-12-13T21:05:00Z",
+   "pHome": 0.6605,
+   "pAway": 0.3355,
+   "expHome": 26,
+   "expAway": 21,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 5.39,
+   "frozen": false
+  },
+  "2026_14_NYG_SEA": {
+   "week": 14,
+   "home": "Seattle Seahawks",
+   "away": "New York Giants",
+   "kickoff": "2026-12-13T21:25:00Z",
+   "pHome": 0.7725,
+   "pAway": 0.2235,
+   "expHome": 25,
+   "expAway": 15,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 9.69,
+   "frozen": false
+  },
+  "2026_14_LA_SF": {
+   "week": 14,
+   "home": "San Francisco 49ers",
+   "away": "Los Angeles Rams",
+   "kickoff": "2026-12-13T21:25:00Z",
+   "pHome": 0.6469,
+   "pAway": 0.3491,
+   "expHome": 24,
+   "expAway": 19,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 4.92,
+   "frozen": false
+  },
+  "2026_14_BUF_GB": {
+   "week": 14,
+   "home": "Green Bay Packers",
+   "away": "Buffalo Bills",
+   "kickoff": "2026-12-14T01:20:00Z",
+   "pHome": 0.4173,
+   "pAway": 0.5787,
+   "expHome": 23,
+   "expAway": 25,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": -2.62,
+   "frozen": false
+  },
+  "2026_14_PIT_JAX": {
+   "week": 14,
+   "home": "Jacksonville Jaguars",
+   "away": "Pittsburgh Steelers",
+   "kickoff": "2026-12-15T01:15:00Z",
+   "pHome": 0.6156,
+   "pAway": 0.3804,
+   "expHome": 21,
+   "expAway": 17,
+   "computedAt": "2026-12-08T09:50:54Z",
+   "spread": 3.85,
    "frozen": false
   }
  }
