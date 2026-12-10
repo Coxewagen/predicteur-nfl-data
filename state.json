@@ -12,12 +12,15 @@
    "injWeek": 13
   },
   "Atlanta Falcons": {
-   "defAbsences": [
+   "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "linebacker titulaire (Divine Deablo, ischio-jambiers, rapport précédent)",
-     "gp": 8
-    },
+     "pos": "receveur titulaire (Jahan Dotson, ischio-jambiers, rapport précédent)",
+     "lane": "pass",
+     "gp": 10
+    }
+   ],
+   "defAbsences": [
     {
      "tier": "titulaire",
      "pos": "cornerback titulaire (Billy Bowman Jr., ischio-jambiers, rapport précédent)",
@@ -31,18 +34,29 @@
      "gp": 1
     },
     {
+     "tier": "titulaire",
+     "pos": "linebacker titulaire (Divine Deablo, IR)",
+     "gp": 8
+    },
+    {
      "tier": "rotation",
      "pos": "edge rusher titulaire (Jalon Walker, IR)",
      "lane": "pass",
      "gp": 0
     }
    ],
-   "offAbsences": [
+   "watch": [
     {
-     "tier": "titulaire",
-     "pos": "receveur titulaire (Jahan Dotson, ischio-jambiers, rapport précédent)",
-     "lane": "pass",
-     "gp": 10
+     "name": "Kyle Pitts",
+     "pos": "tight end",
+     "etat": "entraînement limité",
+     "why": "pied"
+    },
+    {
+     "name": "Gervon Dexter Sr.",
+     "pos": "défenseur de ligne",
+     "etat": "entraînement limité",
+     "why": "genou"
     }
    ],
    "injReport": "provisoire",
@@ -89,6 +103,20 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Jacoby Brissett",
    "qbReplacementStarts": 75,
+   "watch": [
+    {
+     "name": "Trey Hendrickson",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "coude"
+    },
+    {
+     "name": "Rashod Bateman",
+     "pos": "receveur",
+     "etat": "absent à l’entraînement",
+     "why": "maladie"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 12
   },
@@ -124,6 +152,14 @@
      "gp": 0
     }
    ],
+   "watch": [
+    {
+     "name": "D'Andre Swift",
+     "pos": "coureur",
+     "etat": "entraînement limité",
+     "why": "genou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -133,6 +169,20 @@
      "tier": "titulaire",
      "pos": "linebacker titulaire (Demetrius Knight Jr., genou, rapport précédent)",
      "gp": 11
+    }
+   ],
+   "watch": [
+    {
+     "name": "Tee Higgins",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "ischio-jambiers"
+    },
+    {
+     "name": "Joe Burrow",
+     "pos": "quarterback",
+     "etat": "entraînement limité",
+     "why": "cheville"
     }
    ],
    "injReport": "provisoire",
@@ -155,79 +205,7 @@
    "injReport": "provisoire",
    "injWeek": 13
   },
-  "Detroit Lions": {
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "coureur titulaire (Isiah Pacheco, dos, rapport précédent)",
-     "lane": "rush",
-     "gp": 0
-    },
-    {
-     "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Ben Bartch, IR)",
-     "lane": "line",
-     "gp": 2
-    },
-    {
-     "tier": "titulaire",
-     "pos": "centre titulaire (Cade Mays, IR)",
-     "lane": "line",
-     "gp": 2
-    }
-   ],
-   "defAbsences": [
-    {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (Avonte Maddox, IR)",
-     "lane": "pass",
-     "gp": 2
-    },
-    {
-     "tier": "elite",
-     "pos": "edge rusher titulaire (Aidan Hutchinson, IR)",
-     "lane": "pass",
-     "gp": 9
-    },
-    {
-     "tier": "elite",
-     "pos": "linebacker titulaire (Jack Campbell, IR)",
-     "gp": 7
-    },
-    {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (Thomas Harper, IR)",
-     "lane": "pass",
-     "gp": 2
-    }
-   ],
-   "injReport": "provisoire",
-   "injWeek": 13
-  },
   "Houston Texans": {
-   "defAbsences": [
-    {
-     "tier": "elite",
-     "pos": "edge rusher titulaire (Danielle Hunter, ischio-jambiers, rapport précédent)",
-     "lane": "pass",
-     "gp": 8
-    },
-    {
-     "tier": "titulaire",
-     "pos": "linebacker titulaire (Jake Hansen, dos, rapport précédent)",
-     "gp": 11
-    },
-    {
-     "tier": "titulaire",
-     "pos": "linebacker titulaire (Jacob Hummel, abdomen, rapport précédent)",
-     "gp": 1
-    },
-    {
-     "tier": "elite",
-     "pos": "linebacker titulaire (Azeez Al-Shaair, IR)",
-     "gp": 7
-    }
-   ],
    "offAbsences": [
     {
      "tier": "titulaire",
@@ -242,45 +220,28 @@
      "gp": 0
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 13
-  },
-  "Indianapolis Colts": {
    "defAbsences": [
     {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (Charvarius Ward, genou, rapport précédent)",
-     "lane": "pass",
-     "gp": 10
+     "tier": "elite",
+     "pos": "linebacker titulaire (Azeez Al-Shaair, IR)",
+     "gp": 7
     },
     {
      "tier": "titulaire",
-     "pos": "linebacker titulaire (Akeem Davis-Gaither, IR)",
-     "gp": 8
-    },
-    {
-     "tier": "rotation",
-     "pos": "edge rusher titulaire (Micheal Clemons, IR)",
-     "lane": "pass",
-     "gp": 2
+     "pos": "linebacker titulaire (Jacob Hummel, IR)",
+     "gp": 1
     }
    ],
-   "offAbsences": [
+   "watch": [
     {
-     "tier": "titulaire",
-     "pos": "receveur titulaire (Alec Pierce, IR)",
-     "lane": "pass",
-     "gp": 2
-    },
-    {
-     "tier": "titulaire",
-     "pos": "ailier droit titulaire (Jalen Travis, genou, rapport précédent)",
-     "lane": "line",
-     "gp": 9
+     "name": "Trent Brown",
+     "pos": "ailier droit",
+     "etat": "absent à l’entraînement",
+     "why": "doigt"
     }
    ],
    "injReport": "provisoire",
-   "injWeek": 12
+   "injWeek": 13
   },
   "Jacksonville Jaguars": {
    "offAbsences": [
@@ -345,12 +306,6 @@
      "gp": 7
     },
     {
-     "tier": "elite",
-     "pos": "garde droit titulaire (Trey Smith, cheville, rapport précédent)",
-     "lane": "line",
-     "gp": 10
-    },
-    {
      "tier": "titulaire",
      "pos": "ailier gauche titulaire (Josh Simmons, IR)",
      "lane": "line",
@@ -363,6 +318,14 @@
      "pos": "cornerback titulaire (L'Jarius Sneed, IR)",
      "lane": "pass",
      "gp": 6
+    }
+   ],
+   "watch": [
+    {
+     "name": "Joshua Ezeudu",
+     "pos": "garde gauche",
+     "etat": "entraînement limité",
+     "why": "pied"
     }
    ],
    "injReport": "provisoire",
@@ -406,6 +369,32 @@
      "pos": "cornerback titulaire (Jaylen Watson, IR)",
      "lane": "pass",
      "gp": 7
+    }
+   ],
+   "watch": [
+    {
+     "name": "Myles Garrett",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "ischio-jambiers"
+    },
+    {
+     "name": "Kam Curl",
+     "pos": "safety",
+     "etat": "entraînement limité",
+     "why": "orteil"
+    },
+    {
+     "name": "Kyren Williams",
+     "pos": "coureur",
+     "etat": "absent à l’entraînement",
+     "why": "orteil"
+    },
+    {
+     "name": "Omar Speights",
+     "pos": "linebacker",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
     }
    ],
    "injReport": "provisoire",
@@ -524,6 +513,26 @@
    "qbReplacementTier": "limite",
    "qbReplacementName": "Kyle McCord",
    "qbReplacementStarts": 4,
+   "watch": [
+    {
+     "name": "Julius Brents",
+     "pos": "cornerback",
+     "etat": "entraînement limité",
+     "why": "cou"
+    },
+    {
+     "name": "Dante Trader Jr.",
+     "pos": "safety",
+     "etat": "entraînement limité",
+     "why": "aine"
+    },
+    {
+     "name": "Ollie Gordon II",
+     "pos": "coureur",
+     "etat": "absent à l’entraînement",
+     "why": "cheville"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -531,12 +540,13 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "linebacker titulaire (Blake Cashman, dos, rapport précédent)",
-     "gp": 9
+     "pos": "edge rusher titulaire (Andrew Van Ginkel, épaule)",
+     "lane": "pass",
+     "gp": 12
     },
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Isaiah Rodgers, thigh, rapport précédent)",
+     "pos": "cornerback titulaire (Isaiah Rodgers, thigh)",
      "lane": "pass",
      "gp": 9
     }
@@ -556,84 +566,14 @@
    ],
    "watch": [
     {
-     "name": "Andrew Van Ginkel",
-     "pos": "edge rusher",
-     "etat": "absent à l’entraînement",
-     "why": "épaule"
-    }
-   ],
-   "injReport": "provisoire",
-   "injWeek": 13
-  },
-  "New England Patriots": {
-   "defAbsences": [
-    {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (Carlton Davis III, genou, rapport précédent)",
-     "lane": "pass",
-     "gp": 5
-    },
-    {
-     "tier": "titulaire",
-     "pos": "défenseur de ligne titulaire (Christian Barmore, genou, rapport précédent)",
-     "gp": 10
-    },
-    {
-     "tier": "titulaire",
-     "pos": "edge rusher titulaire (Harold Landry III, IR)",
-     "lane": "pass",
-     "gp": 0
-    }
-   ],
-   "offAbsences": [
-    {
-     "tier": "elite",
-     "pos": "receveur titulaire (A.J. Brown, IR)",
-     "lane": "pass",
-     "gp": 4
-    },
-    {
-     "tier": "rotation",
-     "pos": "tight end titulaire (Julian Hill, IR)",
-     "gp": 0
-    },
-    {
-     "tier": "titulaire",
-     "pos": "garde droit titulaire (Mike Onwenu, IR)",
-     "lane": "line",
-     "gp": 2
-    }
-   ],
-   "qbOut": true,
-   "qbTier": "elite",
-   "qbGp": 10,
-   "qbName": "Drake Maye",
-   "qbWhy": "péroné, rapport précédent",
-   "qbReplacementTier": "standard",
-   "qbReplacementName": "Tommy DeVito",
-   "qbReplacementStarts": 12,
-   "watch": [
-    {
-     "name": "Morgan Moses",
-     "pos": "ailier droit",
-     "etat": "entraînement limité",
-     "why": "pied"
-    },
-    {
-     "name": "Christian Elliss",
+     "name": "Blake Cashman",
      "pos": "linebacker",
-     "etat": "entraînement limité",
-     "why": "pied"
-    },
-    {
-     "name": "DeMario Douglas",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "cheville"
+     "etat": "incertain pour le match",
+     "why": "dos"
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 13
+   "injReport": "final",
+   "injWeek": 14
   },
   "New York Giants": {
    "offAbsences": [
@@ -694,27 +634,40 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "J.J. McCarthy",
    "qbReplacementStarts": 16,
+   "watch": [
+    {
+     "name": "Jermaine Eluemunor",
+     "pos": "ailier droit",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Malik Nabers",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "heel"
+    },
+    {
+     "name": "Abdul Carter",
+     "pos": "edge rusher",
+     "etat": "entraînement limité",
+     "why": "cou"
+    },
+    {
+     "name": "Colton Hood",
+     "pos": "cornerback",
+     "etat": "absent à l’entraînement",
+     "why": "commotion"
+    },
+    {
+     "name": "Francis Mauigoa",
+     "pos": "garde droit",
+     "etat": "entraînement limité",
+     "why": "cou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
-  },
-  "New York Jets": {
-   "defAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "défenseur de ligne titulaire (David Onyemata, abdomen, rapport précédent)",
-     "gp": 2
-    }
-   ],
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "receveur titulaire (Omar Cooper Jr., cheville, rapport précédent)",
-     "lane": "pass",
-     "gp": 6
-    }
-   ],
-   "injReport": "provisoire",
-   "injWeek": 12
   },
   "Philadelphia Eagles": {
    "defAbsences": [
@@ -756,6 +709,62 @@
    "qbReplacementTier": "limite",
    "qbReplacementName": "Joe Milton III",
    "qbReplacementStarts": 5,
+   "watch": [
+    {
+     "name": "Kenny Moore II",
+     "pos": "cornerback",
+     "etat": "entraînement limité",
+     "why": "pied"
+    },
+    {
+     "name": "Jordan Mailata",
+     "pos": "ailier gauche",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "DeVonta Smith",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "glute"
+    },
+    {
+     "name": "Riq Woolen",
+     "pos": "cornerback",
+     "etat": "absent à l’entraînement",
+     "why": "quadriceps"
+    },
+    {
+     "name": "Jalyx Hunt",
+     "pos": "edge rusher",
+     "etat": "entraînement limité",
+     "why": "épaule"
+    },
+    {
+     "name": "Jeremiah Trotter Jr.",
+     "pos": "linebacker",
+     "etat": "absent à l’entraînement",
+     "why": "commotion"
+    },
+    {
+     "name": "Quinyon Mitchell",
+     "pos": "cornerback",
+     "etat": "entraînement limité",
+     "why": "quadriceps"
+    },
+    {
+     "name": "Drew Kendall",
+     "pos": "centre",
+     "etat": "entraînement limité",
+     "why": "heel"
+    },
+    {
+     "name": "Jihaad Campbell",
+     "pos": "linebacker",
+     "etat": "entraînement limité",
+     "why": "genou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -811,6 +820,32 @@
      "gp": 12
     }
    ],
+   "watch": [
+    {
+     "name": "Mike Evans",
+     "pos": "receveur",
+     "etat": "absent à l’entraînement",
+     "why": "tendon d’Achille"
+    },
+    {
+     "name": "Mac Jones",
+     "pos": "quarterback",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Dominick Puni",
+     "pos": "garde droit",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Upton Stout",
+     "pos": "safety",
+     "etat": "entraînement limité",
+     "why": "épaule"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -828,22 +863,42 @@
      "gp": 4
     }
    ],
+   "watch": [
+    {
+     "name": "Chris Godwin Jr.",
+     "pos": "receveur",
+     "etat": "absent à l’entraînement",
+     "why": "épaule"
+    },
+    {
+     "name": "Calijah Kancey",
+     "pos": "défenseur de ligne",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Cody Mauch",
+     "pos": "garde droit",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
   "Tennessee Titans": {
    "offAbsences": [
     {
-     "tier": "rotation",
-     "pos": "receveur titulaire (Chimere Dike, épaule, rapport précédent)",
-     "lane": "pass",
-     "gp": 11
-    },
-    {
      "tier": "titulaire",
      "pos": "receveur titulaire (Wan'Dale Robinson, IR)",
      "lane": "pass",
      "gp": 9
+    },
+    {
+     "tier": "rotation",
+     "pos": "receveur titulaire (Chimere Dike, IR)",
+     "lane": "pass",
+     "gp": 11
     },
     {
      "tier": "titulaire",
@@ -869,6 +924,14 @@
      "pos": "edge rusher titulaire (Jaylen Harrell, IR)",
      "lane": "pass",
      "gp": 0
+    }
+   ],
+   "watch": [
+    {
+     "name": "John Franklin-Myers",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "dos"
     }
    ],
    "injReport": "provisoire",
@@ -918,6 +981,32 @@
      "gp": 0
     }
    ],
+   "watch": [
+    {
+     "name": "Lucas Patrick",
+     "pos": "centre",
+     "etat": "entraînement limité",
+     "why": "dos"
+    },
+    {
+     "name": "Frankie Luvu",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "maladie"
+    },
+    {
+     "name": "Sam Cosmi",
+     "pos": "garde droit",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Jayden Daniels",
+     "pos": "quarterback",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -946,6 +1035,44 @@
      "pos": "centre titulaire (Jacob Monk, IR)",
      "lane": "line",
      "gp": 4
+    }
+   ],
+   "watch": [
+    {
+     "name": "Josh Jacobs",
+     "pos": "coureur",
+     "etat": "entraînement limité",
+     "why": "doigt"
+    },
+    {
+     "name": "Aaron Banks",
+     "pos": "garde gauche",
+     "etat": "absent à l’entraînement",
+     "why": "coude"
+    },
+    {
+     "name": "Micah Parsons",
+     "pos": "edge rusher",
+     "etat": "entraînement limité",
+     "why": "genou"
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "rib"
+    },
+    {
+     "name": "Lukas Van Ness",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "orteil"
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "cheville"
     }
    ],
    "injReport": "provisoire",
@@ -1003,6 +1130,32 @@
      "gp": 0
     }
    ],
+   "watch": [
+    {
+     "name": "Darren Waller",
+     "pos": "tight end",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Robert Hunt",
+     "pos": "garde droit",
+     "etat": "entraînement limité",
+     "why": "genou"
+    },
+    {
+     "name": "Damien Lewis",
+     "pos": "garde gauche",
+     "etat": "entraînement limité",
+     "why": "orteil"
+    },
+    {
+     "name": "Patrick Jones II",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "cheville"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -1030,6 +1183,141 @@
    "injReport": "provisoire",
    "injWeek": 13
   },
+  "Detroit Lions": {
+   "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Avonte Maddox, IR)",
+     "lane": "pass",
+     "gp": 2
+    },
+    {
+     "tier": "elite",
+     "pos": "edge rusher titulaire (Aidan Hutchinson, IR)",
+     "lane": "pass",
+     "gp": 9
+    },
+    {
+     "tier": "elite",
+     "pos": "linebacker titulaire (Jack Campbell, IR)",
+     "gp": 7
+    },
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Thomas Harper, IR)",
+     "lane": "pass",
+     "gp": 2
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "rotation",
+     "pos": "coureur titulaire (Isiah Pacheco, IR)",
+     "lane": "rush",
+     "gp": 0
+    },
+    {
+     "tier": "titulaire",
+     "pos": "ailier gauche titulaire (Ben Bartch, IR)",
+     "lane": "line",
+     "gp": 2
+    },
+    {
+     "tier": "titulaire",
+     "pos": "centre titulaire (Cade Mays, IR)",
+     "lane": "line",
+     "gp": 2
+    }
+   ],
+   "watch": [
+    {
+     "name": "Penei Sewell",
+     "pos": "ailier gauche",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "coureur",
+     "etat": "absent à l’entraînement",
+     "why": "cheville"
+    }
+   ],
+   "injReport": "provisoire",
+   "injWeek": 13
+  },
+  "New England Patriots": {
+   "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "edge rusher titulaire (Harold Landry III, IR)",
+     "lane": "pass",
+     "gp": 0
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "elite",
+     "pos": "receveur titulaire (A.J. Brown, IR)",
+     "lane": "pass",
+     "gp": 4
+    },
+    {
+     "tier": "rotation",
+     "pos": "tight end titulaire (Julian Hill, IR)",
+     "gp": 0
+    },
+    {
+     "tier": "titulaire",
+     "pos": "garde droit titulaire (Mike Onwenu, IR)",
+     "lane": "line",
+     "gp": 2
+    }
+   ],
+   "qbOut": true,
+   "qbTier": "elite",
+   "qbGp": 10,
+   "qbName": "Drake Maye",
+   "qbWhy": "péroné",
+   "qbReplacementTier": "standard",
+   "qbReplacementName": "Tommy DeVito",
+   "qbReplacementStarts": 12,
+   "injReport": "final",
+   "injWeek": 14
+  },
+  "Indianapolis Colts": {
+   "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "linebacker titulaire (Akeem Davis-Gaither, IR)",
+     "gp": 8
+    },
+    {
+     "tier": "rotation",
+     "pos": "edge rusher titulaire (Micheal Clemons, IR)",
+     "lane": "pass",
+     "gp": 2
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "receveur titulaire (Alec Pierce, IR)",
+     "lane": "pass",
+     "gp": 2
+    }
+   ],
+   "watch": [
+    {
+     "name": "Arden Key",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "cheville"
+    }
+   ],
+   "injReport": "provisoire",
+   "injWeek": 12
+  },
   "New Orleans Saints": {
    "offAbsences": [
     {
@@ -1054,6 +1342,26 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Spencer Rattler",
    "qbReplacementStarts": 13,
+   "watch": [
+    {
+     "name": "David Edwards",
+     "pos": "garde gauche",
+     "etat": "entraînement limité",
+     "why": "épaule"
+    },
+    {
+     "name": "Martin Emerson",
+     "pos": "cornerback",
+     "etat": "absent à l’entraînement",
+     "why": "shin"
+    },
+    {
+     "name": "Quincy Riley",
+     "pos": "cornerback",
+     "etat": "entraînement limité",
+     "why": "dos"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -1079,6 +1387,62 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Shedeur Sanders",
    "qbReplacementStarts": 9,
+   "watch": [
+    {
+     "name": "Tytus Howard",
+     "pos": "ailier droit",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Elgton Jenkins",
+     "pos": "centre",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Quincy Williams",
+     "pos": "linebacker",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Jerry Jeudy",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "hanche"
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "pos": "tight end",
+     "etat": "absent à l’entraînement",
+     "why": "aine"
+    },
+    {
+     "name": "Mason Graham",
+     "pos": "défenseur de ligne",
+     "etat": "absent à l’entraînement",
+     "why": "épaule"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "coureur",
+     "etat": "absent à l’entraînement",
+     "why": "commotion"
+    },
+    {
+     "name": "Denzel Boston",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "quadriceps"
+    },
+    {
+     "name": "KC Concepcion",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "ischio-jambiers"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -1100,8 +1464,40 @@
    "injWeek": 13
   },
   "Buffalo Bills": {
+   "watch": [
+    {
+     "name": "Greg Rousseau",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
+  },
+  "New York Jets": {
+   "watch": [
+    {
+     "name": "Harrison Phillips",
+     "pos": "défenseur de ligne",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Jamien Sherwood",
+     "pos": "linebacker",
+     "etat": "entraînement limité",
+     "why": "orteil"
+    },
+    {
+     "name": "Malachi Moore",
+     "pos": "safety",
+     "etat": "entraînement limité",
+     "why": "genou"
+    }
+   ],
+   "injReport": "provisoire",
+   "injWeek": 12
   }
  },
  "journal": {
@@ -3926,12 +4322,12 @@
    "home": "New England Patriots",
    "away": "Minnesota Vikings",
    "kickoff": "2026-12-11T01:15:00Z",
-   "pHome": 0.3745,
-   "pAway": 0.6215,
+   "pHome": 0.4098,
+   "pAway": 0.5862,
    "expHome": 17,
-   "expAway": 21,
-   "computedAt": "2026-12-10T02:24:22Z",
-   "spread": -4.05,
+   "expAway": 20,
+   "computedAt": "2026-12-10T17:43:47Z",
+   "spread": -2.87,
    "frozen": false
   },
   "2026_14_TB_BAL": {
@@ -3943,7 +4339,7 @@
    "pAway": 0.6378,
    "expHome": 21,
    "expAway": 25,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": -4.6,
    "frozen": false
   },
@@ -3956,7 +4352,7 @@
    "pAway": 0.3017,
    "expHome": 27,
    "expAway": 20,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 6.61,
    "frozen": false
   },
@@ -3969,7 +4365,7 @@
    "pAway": 0.3849,
    "expHome": 22,
    "expAway": 18,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 3.7,
    "frozen": false
   },
@@ -3982,7 +4378,7 @@
    "pAway": 0.1311,
    "expHome": 34,
    "expAway": 19,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 14.3,
    "frozen": false
   },
@@ -3995,7 +4391,7 @@
    "pAway": 0.8817,
    "expHome": 13,
    "expAway": 28,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": -15.35,
    "frozen": false
   },
@@ -4004,12 +4400,12 @@
    "home": "New York Jets",
    "away": "Denver Broncos",
    "kickoff": "2026-12-13T18:00:00Z",
-   "pHome": 0.3887,
-   "pAway": 0.6073,
+   "pHome": 0.3955,
+   "pAway": 0.6005,
    "expHome": 21,
    "expAway": 24,
-   "computedAt": "2026-12-10T02:24:22Z",
-   "spread": -3.57,
+   "computedAt": "2026-12-10T17:43:47Z",
+   "spread": -3.34,
    "frozen": false
   },
   "2026_14_IND_PHI": {
@@ -4017,12 +4413,12 @@
    "home": "Philadelphia Eagles",
    "away": "Indianapolis Colts",
    "kickoff": "2026-12-13T18:00:00Z",
-   "pHome": 0.5627,
-   "pAway": 0.4333,
-   "expHome": 25,
-   "expAway": 22,
-   "computedAt": "2026-12-10T02:24:22Z",
-   "spread": 2.1,
+   "pHome": 0.5265,
+   "pAway": 0.4695,
+   "expHome": 24,
+   "expAway": 23,
+   "computedAt": "2026-12-10T17:43:47Z",
+   "spread": 0.92,
    "frozen": false
   },
   "2026_14_HOU_WAS": {
@@ -4030,12 +4426,12 @@
    "home": "Washington Commanders",
    "away": "Houston Texans",
    "kickoff": "2026-12-13T18:00:00Z",
-   "pHome": 0.4651,
-   "pAway": 0.5309,
-   "expHome": 24,
+   "pHome": 0.4098,
+   "pAway": 0.5862,
+   "expHome": 22,
    "expAway": 25,
-   "computedAt": "2026-12-10T02:24:22Z",
-   "spread": -1.06,
+   "computedAt": "2026-12-10T17:43:47Z",
+   "spread": -2.87,
    "frozen": false
   },
   "2026_14_KC_CIN": {
@@ -4043,12 +4439,12 @@
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
    "kickoff": "2026-12-13T18:00:00Z",
-   "pHome": 0.5246,
-   "pAway": 0.4714,
+   "pHome": 0.4745,
+   "pAway": 0.5215,
    "expHome": 21,
-   "expAway": 20,
-   "computedAt": "2026-12-10T02:24:22Z",
-   "spread": 0.86,
+   "expAway": 22,
+   "computedAt": "2026-12-10T17:43:47Z",
+   "spread": -0.76,
    "frozen": false
   },
   "2026_14_LAC_LV": {
@@ -4060,7 +4456,7 @@
    "pAway": 0.3355,
    "expHome": 26,
    "expAway": 21,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 5.39,
    "frozen": false
   },
@@ -4073,7 +4469,7 @@
    "pAway": 0.2235,
    "expHome": 25,
    "expAway": 15,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 9.69,
    "frozen": false
   },
@@ -4086,7 +4482,7 @@
    "pAway": 0.3753,
    "expHome": 24,
    "expAway": 20,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 4.02,
    "frozen": false
   },
@@ -4099,7 +4495,7 @@
    "pAway": 0.5787,
    "expHome": 23,
    "expAway": 25,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": -2.62,
    "frozen": false
   },
@@ -4112,7 +4508,7 @@
    "pAway": 0.3804,
    "expHome": 21,
    "expAway": 17,
-   "computedAt": "2026-12-10T02:24:22Z",
+   "computedAt": "2026-12-10T17:43:47Z",
    "spread": 3.85,
    "frozen": false
   }
