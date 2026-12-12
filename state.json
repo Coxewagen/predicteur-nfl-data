@@ -679,7 +679,7 @@
     {
      "name": "Quenton Nelson",
      "pos": "garde gauche",
-     "etat": "entraînement limité",
+     "etat": "absent à l’entraînement",
      "why": "genou"
     },
     {
@@ -956,6 +956,12 @@
      "pos": "coureur",
      "etat": "entraînement limité",
      "why": "orteil"
+    },
+    {
+     "name": "Emmanuel Forbes",
+     "pos": "cornerback",
+     "etat": "entraînement limité",
+     "why": "tendon d’Achille"
     },
     {
      "name": "Omar Speights",
@@ -4375,7 +4381,7 @@
    "pAway": 0.608,
    "expHome": 21,
    "expAway": 25,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -3.59,
    "frozen": false
   },
@@ -4388,7 +4394,7 @@
    "pAway": 0.3017,
    "expHome": 27,
    "expAway": 20,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 6.61,
    "frozen": false
   },
@@ -4401,7 +4407,7 @@
    "pAway": 0.3849,
    "expHome": 22,
    "expAway": 18,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 3.7,
    "frozen": false
   },
@@ -4414,7 +4420,7 @@
    "pAway": 0.1311,
    "expHome": 34,
    "expAway": 19,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 14.3,
    "frozen": false
   },
@@ -4427,7 +4433,7 @@
    "pAway": 0.8817,
    "expHome": 13,
    "expAway": 28,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -15.35,
    "frozen": false
   },
@@ -4440,7 +4446,7 @@
    "pAway": 0.6005,
    "expHome": 21,
    "expAway": 24,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -3.34,
    "frozen": false
   },
@@ -4453,7 +4459,7 @@
    "pAway": 0.4695,
    "expHome": 24,
    "expAway": 23,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 0.92,
    "frozen": false
   },
@@ -4466,7 +4472,7 @@
    "pAway": 0.5248,
    "expHome": 24,
    "expAway": 25,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -0.86,
    "frozen": false
   },
@@ -4479,7 +4485,7 @@
    "pAway": 0.5093,
    "expHome": 21,
    "expAway": 22,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -0.36,
    "frozen": false
   },
@@ -4492,7 +4498,7 @@
    "pAway": 0.328,
    "expHome": 26,
    "expAway": 21,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 5.66,
    "frozen": false
   },
@@ -4505,7 +4511,7 @@
    "pAway": 0.2235,
    "expHome": 25,
    "expAway": 15,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 9.69,
    "frozen": false
   },
@@ -4518,7 +4524,7 @@
    "pAway": 0.3958,
    "expHome": 24,
    "expAway": 21,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 3.33,
    "frozen": false
   },
@@ -4531,7 +4537,7 @@
    "pAway": 0.5787,
    "expHome": 23,
    "expAway": 25,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": -2.62,
    "frozen": false
   },
@@ -4544,7 +4550,7 @@
    "pAway": 0.3576,
    "expHome": 22,
    "expAway": 17,
-   "computedAt": "2026-12-11T08:53:51Z",
+   "computedAt": "2026-12-12T02:09:13Z",
    "spread": 4.62,
    "frozen": false
   }
