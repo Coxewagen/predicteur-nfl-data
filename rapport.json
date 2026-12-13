@@ -7,9 +7,7 @@
  "revenus": [
   "Arizona Cardinals : Cody Simon n'apparaît plus comme indisponible",
   "Dallas Cowboys : Jake Ferguson n'apparaît plus comme indisponible",
-  "Dallas Cowboys : TJ Bass n'apparaît plus comme indisponible",
-  "Jacksonville Jaguars : Parker Washington n'apparaît plus comme indisponible",
-  "Jacksonville Jaguars : Bhayshul Tuten n'apparaît plus comme indisponible"
+  "Dallas Cowboys : TJ Bass n'apparaît plus comme indisponible"
  ],
  "qb": [
   "Atlanta Falcons : quarterback titulaire indisponible (Michael Penix Jr.), aucun malus QB retenu",
@@ -45,8 +43,7 @@
   "Houston Texans : Aireontae Ersery (OL, aine) -> off titulaire, salaire 2.3 M$ (top 35 % du poste), 99 % des snaps, 12 match(s) joué(s)",
   "Indianapolis Colts : Arden Key (DL, cheville) -> def rotation, salaire 8.0 M$ (top 20 % du poste), 59 % des snaps, 7 match(s) joué(s)",
   "Indianapolis Colts : Will Mallory (TE, ischio-jambiers) ignoré — pas titulaire",
-  "Jacksonville Jaguars : Parker Washington (WR, épaule, rapport précédent) -> off titulaire, salaire 1.0 M$ (top 61 % du poste), 75 % des snaps, 10 match(s) joué(s)",
-  "Jacksonville Jaguars : Bhayshul Tuten (RB, cheville, rapport précédent) -> off rotation, salaire 1.3 M$ (top 37 % du poste), 53 % des snaps, 10 match(s) joué(s)",
+  "Jacksonville Jaguars : Parker Washington (WR, épaule) -> off titulaire, salaire 1.0 M$ (top 61 % du poste), 75 % des snaps, 10 match(s) joué(s)",
   "Kansas City Chiefs : L'Jarius Sneed (DB, genou) -> def titulaire, salaire 1.2 M$ (top 48 % du poste), 80 % des snaps, 6 match(s) joué(s)",
   "Kansas City Chiefs : Omarr Norman-Lott (DL, genou) ignoré — pas titulaire",
   "Los Angeles Rams : Josh Wallace (DB, ischio-jambiers) -> def titulaire, salaire 1.0 M$ (top 72 % du poste), 80 % des snaps, 12 match(s) joué(s)",
@@ -71,8 +68,9 @@
   "Philadelphia Eagles : Riq Woolen (DB, quadriceps) -> def titulaire, salaire 12.0 M$ (top 11 % du poste), 94 % des snaps, 11 match(s) joué(s)",
   "Philadelphia Eagles : Kelee Ringo (DB, ischio-jambiers) ignoré — pas titulaire",
   "Philadelphia Eagles : Jeremiah Trotter Jr. (LB, commotion) -> def titulaire, salaire 1.1 M$ (top 62 % du poste), 66 % des snaps, 9 match(s) joué(s)",
-  "Pittsburgh Steelers : Brandin Echols (DB, quadriceps, rapport précédent) ignoré — pas titulaire",
-  "Pittsburgh Steelers : Jack Sawyer (LB, genou, rapport précédent) ignoré — pas titulaire",
+  "Pittsburgh Steelers : Brandin Echols (DB, quadriceps) ignoré — pas titulaire",
+  "Pittsburgh Steelers : Jack Sawyer (LB, genou) ignoré — pas titulaire",
+  "Pittsburgh Steelers : Donte Kent (DB, genou) ignoré — pas titulaire",
   "Seattle Seahawks : Jarran Reed (DL, orteil) ignoré — pas titulaire",
   "Seattle Seahawks : Abraham Lucas (OL, cheville) -> off titulaire, salaire 15.3 M$ (top 11 % du poste), 100 % des snaps, 10 match(s) joué(s)",
   "Seattle Seahawks : Nehemiah Pritchett (DB, ischio-jambiers) ignoré — pas titulaire",
@@ -294,7 +292,6 @@
   "New York Jets : Tyler Baron (LB, IR) ignoré — pas titulaire",
   "Buffalo Bills : Dorian Strong (DB, IR) ignoré — pas titulaire",
   "Los Angeles Chargers : Branson Taylor (OL, IR) ignoré — pas titulaire",
-  "Pittsburgh Steelers : Donte Kent (DB, IR) ignoré — pas titulaire",
   "Denver Broncos : Caleb Lohner (TE, IR) ignoré — pas titulaire",
   "New York Giants : Korie Black (DB, IR) ignoré — pas titulaire",
   "New Orleans Saints : Moliki Matavao (TE, IR) ignoré — pas titulaire",

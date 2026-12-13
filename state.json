@@ -447,14 +447,8 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "receveur titulaire (Parker Washington, épaule, rapport précédent)",
+     "pos": "receveur titulaire (Parker Washington, épaule)",
      "lane": "pass",
-     "gp": 10
-    },
-    {
-     "tier": "rotation",
-     "pos": "coureur titulaire (Bhayshul Tuten, cheville, rapport précédent)",
-     "lane": "rush",
      "gp": 10
     },
     {
@@ -485,26 +479,20 @@
    ],
    "watch": [
     {
-     "name": "Jakobi Meyers",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    },
-    {
-     "name": "Cole Van Lanen",
-     "pos": "ailier droit",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
      "name": "Antonio Johnson",
      "pos": "safety",
      "etat": "entraînement limité",
      "why": "épaule"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "coureur",
+     "etat": "incertain pour le match",
+     "why": "cheville"
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 13
+   "injReport": "final",
+   "injWeek": 14
   },
   "Kansas City Chiefs": {
    "defAbsences": [
@@ -1234,8 +1222,16 @@
      "gp": 9
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 13
+   "watch": [
+    {
+     "name": "Rico Dowdle",
+     "pos": "coureur",
+     "etat": "incertain pour le match",
+     "why": "commotion"
+    }
+   ],
+   "injReport": "final",
+   "injWeek": 14
   },
   "New England Patriots": {
    "defAbsences": [
@@ -4215,7 +4211,7 @@
    "pAway": 0.6222,
    "expHome": 20,
    "expAway": 24,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": -4.07,
    "frozen": false
   },
@@ -4228,7 +4224,7 @@
    "pAway": 0.3106,
    "expHome": 27,
    "expAway": 21,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 6.28,
    "frozen": false
   },
@@ -4241,7 +4237,7 @@
    "pAway": 0.4146,
    "expHome": 21,
    "expAway": 19,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 2.71,
    "frozen": false
   },
@@ -4254,7 +4250,7 @@
    "pAway": 0.1686,
    "expHome": 31,
    "expAway": 19,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 12.24,
    "frozen": false
   },
@@ -4267,7 +4263,7 @@
    "pAway": 0.8932,
    "expHome": 12,
    "expAway": 28,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": -16.13,
    "frozen": false
   },
@@ -4280,7 +4276,7 @@
    "pAway": 0.6005,
    "expHome": 21,
    "expAway": 24,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": -3.34,
    "frozen": false
   },
@@ -4293,7 +4289,7 @@
    "pAway": 0.4943,
    "expHome": 24,
    "expAway": 24,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 0.12,
    "frozen": false
   },
@@ -4306,7 +4302,7 @@
    "pAway": 0.4918,
    "expHome": 22,
    "expAway": 22,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 0.2,
    "frozen": false
   },
@@ -4319,7 +4315,7 @@
    "pAway": 0.5093,
    "expHome": 21,
    "expAway": 22,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": -0.36,
    "frozen": false
   },
@@ -4332,7 +4328,7 @@
    "pAway": 0.3292,
    "expHome": 26,
    "expAway": 21,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 5.62,
    "frozen": false
   },
@@ -4345,7 +4341,7 @@
    "pAway": 0.2395,
    "expHome": 25,
    "expAway": 16,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 9.02,
    "frozen": false
   },
@@ -4358,7 +4354,7 @@
    "pAway": 0.3289,
    "expHome": 27,
    "expAway": 21,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": 5.63,
    "frozen": false
   },
@@ -4371,7 +4367,7 @@
    "pAway": 0.5453,
    "expHome": 24,
    "expAway": 26,
-   "computedAt": "2026-12-12T17:43:58Z",
+   "computedAt": "2026-12-13T07:19:36Z",
    "spread": -1.53,
    "frozen": false
   },
@@ -4380,12 +4376,12 @@
    "home": "Jacksonville Jaguars",
    "away": "Pittsburgh Steelers",
    "kickoff": "2026-12-15T01:15:00Z",
-   "pHome": 0.6384,
-   "pAway": 0.3576,
+   "pHome": 0.6479,
+   "pAway": 0.3481,
    "expHome": 22,
    "expAway": 17,
-   "computedAt": "2026-12-12T17:43:58Z",
-   "spread": 4.62,
+   "computedAt": "2026-12-13T07:19:36Z",
+   "spread": 4.95,
    "frozen": false
   }
  }
