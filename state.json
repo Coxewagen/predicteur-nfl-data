@@ -84,12 +84,12 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "edge rusher titulaire (Greg Rousseau, genou)",
+     "pos": "edge rusher titulaire (Greg Rousseau, genou, rapport précédent)",
      "lane": "pass",
      "gp": 12
     }
    ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 14
   },
   "Carolina Panthers": {
@@ -724,7 +724,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "ailier droit titulaire (Abraham Lucas, cheville)",
+     "pos": "ailier droit titulaire (Abraham Lucas, cheville, rapport précédent)",
      "lane": "line",
      "gp": 10
     },
@@ -735,15 +735,7 @@
      "gp": 5
     }
    ],
-   "watch": [
-    {
-     "name": "Quenton Nelson",
-     "pos": "garde gauche",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 14
   },
   "Tampa Bay Buccaneers": {
@@ -907,34 +899,8 @@
    "qbWhy": "IR",
    "qbReplacementTier": "standard",
    "qbReplacementName": "J.J. McCarthy",
-   "qbReplacementStarts": 16,
-   "watch": [
-    {
-     "name": "Malik Nabers",
-     "pos": "receveur",
-     "etat": "absent à l’entraînement",
-     "why": "heel"
-    },
-    {
-     "name": "Tyrone Tracy Jr.",
-     "pos": "coureur",
-     "etat": "entraînement limité",
-     "why": "ischio-jambiers"
-    },
-    {
-     "name": "Abdul Carter",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "cou"
-    },
-    {
-     "name": "Cam Skattebo",
-     "pos": "coureur",
-     "etat": "entraînement limité",
-     "why": "mollet"
-    }
-   ],
-   "injReport": "final",
+   "qbReplacementStarts": 17,
+   "injReport": "provisoire",
    "injWeek": 14
   },
   "Green Bay Packers": {
@@ -958,57 +924,7 @@
      "gp": 2
     }
    ],
-   "watch": [
-    {
-     "name": "Josh Jacobs",
-     "pos": "coureur",
-     "etat": "incertain pour le match",
-     "why": "doigt"
-    },
-    {
-     "name": "Aaron Banks",
-     "pos": "garde gauche",
-     "etat": "incertain pour le match",
-     "why": "coude"
-    },
-    {
-     "name": "Micah Parsons",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
-     "name": "Sean Rhyan",
-     "pos": "centre",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "rib"
-    },
-    {
-     "name": "Lukas Van Ness",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "orteil"
-    },
-    {
-     "name": "Jacob Monk",
-     "pos": "centre",
-     "etat": "incertain pour le match",
-     "why": "quadriceps"
-    },
-    {
-     "name": "Matthew Golden",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 14
   },
   "Pittsburgh Steelers": {
@@ -4138,7 +4054,10 @@
    "expAway": 16,
    "computedAt": "2026-12-13T07:19:36Z",
    "spread": 9.02,
-   "frozen": true
+   "frozen": true,
+   "homeScore": 38,
+   "awayScore": 10,
+   "correct": true
   },
   "2026_14_LA_SF": {
    "week": 14,
@@ -4167,7 +4086,10 @@
    "expAway": 26,
    "computedAt": "2026-12-14T00:31:45Z",
    "spread": -1.24,
-   "frozen": false
+   "frozen": true,
+   "homeScore": 37,
+   "awayScore": 40,
+   "correct": true
   },
   "2026_14_PIT_JAX": {
    "week": 14,
@@ -4178,7 +4100,7 @@
    "pAway": 0.3481,
    "expHome": 22,
    "expAway": 17,
-   "computedAt": "2026-12-14T00:31:45Z",
+   "computedAt": "2026-12-14T18:31:56Z",
    "spread": 4.95,
    "frozen": false
   }
