@@ -6,6 +6,37 @@
      "tier": "titulaire",
      "pos": "linebacker titulaire (Cody Simon, épaule, rapport précédent)",
      "gp": 10
+    },
+    {
+     "tier": "titulaire",
+     "pos": "safety titulaire (Andrew Wingard, IR)",
+     "gp": 7
+    },
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Will Johnson, IR)",
+     "lane": "pass",
+     "gp": 2
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "rotation",
+     "pos": "receveur titulaire (Kendrick Bourne, IR)",
+     "lane": "pass",
+     "gp": 8
+    },
+    {
+     "tier": "titulaire",
+     "pos": "receveur titulaire (Michael Wilson, IR)",
+     "lane": "pass",
+     "gp": 9
+    },
+    {
+     "tier": "titulaire",
+     "pos": "ailier droit titulaire (Paris Johnson Jr., IR)",
+     "lane": "line",
+     "gp": 4
     }
    ],
    "injReport": "provisoire",
@@ -185,6 +216,26 @@
      "gp": 0
     }
    ],
+   "watch": [
+    {
+     "name": "Cam Lewis",
+     "pos": "safety",
+     "etat": "absent à l’entraînement",
+     "why": "cheville"
+    },
+    {
+     "name": "Austin Booker",
+     "pos": "edge rusher",
+     "etat": "absent à l’entraînement",
+     "why": "oblique"
+    },
+    {
+     "name": "Ozzy Trapilo",
+     "pos": "ailier gauche",
+     "etat": "absent à l’entraînement",
+     "why": "pied"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 14
   },
@@ -235,6 +286,14 @@
      "gp": 7
     }
    ],
+   "defAbsences": [
+    {
+     "tier": "elite",
+     "pos": "cornerback titulaire (DaRon Bland, IR)",
+     "lane": "pass",
+     "gp": 10
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 13
   },
@@ -254,6 +313,11 @@
     }
    ],
    "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "safety titulaire (Chuck Clark, IR)",
+     "gp": 12
+    },
     {
      "tier": "titulaire",
      "pos": "cornerback titulaire (Avonte Maddox, IR)",
@@ -484,6 +548,11 @@
      "gp": 9
     },
     {
+     "tier": "rotation",
+     "pos": "linebacker titulaire (Denzel Perryman, IR)",
+     "gp": 5
+    },
+    {
      "tier": "elite",
      "pos": "safety titulaire (Derwin James, IR)",
      "gp": 3
@@ -507,6 +576,26 @@
      "pos": "ailier gauche titulaire (Rashawn Slater, IR)",
      "lane": "line",
      "gp": 4
+    }
+   ],
+   "watch": [
+    {
+     "name": "David Njoku",
+     "pos": "tight end",
+     "etat": "entraînement limité",
+     "why": "épaule"
+    },
+    {
+     "name": "Tre Harris",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "dos"
+    },
+    {
+     "name": "Travis Burke",
+     "pos": "ailier droit",
+     "etat": "entraînement limité",
+     "why": "épaule"
     }
    ],
    "injReport": "provisoire",
@@ -557,6 +646,12 @@
      "pos": "ailier droit titulaire (Austin Jackson, coude, rapport précédent)",
      "lane": "line",
      "gp": 11
+    },
+    {
+     "tier": "titulaire",
+     "pos": "ailier gauche titulaire (Chukwuebuka Godrick, IR)",
+     "lane": "line",
+     "gp": 3
     }
    ],
    "defAbsences": [
@@ -703,6 +798,32 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Joe Milton III",
    "qbReplacementStarts": 6,
+   "watch": [
+    {
+     "name": "Jalen Carter",
+     "pos": "défenseur de ligne",
+     "etat": "entraînement limité",
+     "why": "cou"
+    },
+    {
+     "name": "Darius Cooper",
+     "pos": "receveur",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Drew Kendall",
+     "pos": "centre",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Jihaad Campbell",
+     "pos": "linebacker",
+     "etat": "entraînement limité",
+     "why": "genou"
+    }
+   ],
    "injReport": "provisoire",
    "injWeek": 14
   },
@@ -1002,6 +1123,50 @@
      "tier": "titulaire",
      "pos": "safety titulaire (Malik Mustapha, IR)",
      "gp": 12
+    }
+   ],
+   "watch": [
+    {
+     "name": "Mike Evans",
+     "pos": "receveur",
+     "etat": "absent à l’entraînement",
+     "why": "tendon d’Achille"
+    },
+    {
+     "name": "Dre Greenlaw",
+     "pos": "linebacker",
+     "etat": "entraînement limité",
+     "why": "cou"
+    },
+    {
+     "name": "Deebo Samuel Sr.",
+     "pos": "receveur",
+     "etat": "entraînement limité",
+     "why": "épaule"
+    },
+    {
+     "name": "Deommodore Lenoir",
+     "pos": "cornerback",
+     "etat": "absent à l’entraînement",
+     "why": "genou"
+    },
+    {
+     "name": "Mac Jones",
+     "pos": "quarterback",
+     "etat": "entraînement limité",
+     "why": "cheville"
+    },
+    {
+     "name": "Dominick Puni",
+     "pos": "garde droit",
+     "etat": "entraînement limité",
+     "why": "genou"
+    },
+    {
+     "name": "Upton Stout",
+     "pos": "safety",
+     "etat": "entraînement limité",
+     "why": "épaule"
     }
    ],
    "injReport": "provisoire",
@@ -4090,12 +4255,12 @@
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
    "kickoff": "2026-12-18T01:15:00Z",
-   "pHome": 0.2236,
-   "pAway": 0.7724,
+   "pHome": 0.2206,
+   "pAway": 0.7754,
    "expHome": 20,
    "expAway": 30,
-   "computedAt": "2026-12-15T15:16:19Z",
-   "spread": -9.69,
+   "computedAt": "2026-12-16T08:22:26Z",
+   "spread": -9.82,
    "frozen": false
   },
   "2026_15_SEA_PHI": {
@@ -4107,7 +4272,7 @@
    "pAway": 0.8006,
    "expHome": 15,
    "expAway": 26,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": -10.94,
    "frozen": false
   },
@@ -4120,7 +4285,7 @@
    "pAway": 0.4047,
    "expHome": 28,
    "expAway": 25,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 3.04,
    "frozen": false
   },
@@ -4133,7 +4298,7 @@
    "pAway": 0.6466,
    "expHome": 26,
    "expAway": 31,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": -4.91,
    "frozen": false
   },
@@ -4142,12 +4307,12 @@
    "home": "Green Bay Packers",
    "away": "Miami Dolphins",
    "kickoff": "2026-12-20T18:00:00Z",
-   "pHome": 0.907,
-   "pAway": 0.089,
+   "pHome": 0.9097,
+   "pAway": 0.0863,
    "expHome": 29,
-   "expAway": 12,
-   "computedAt": "2026-12-15T15:16:19Z",
-   "spread": 17.17,
+   "expAway": 11,
+   "computedAt": "2026-12-16T08:22:26Z",
+   "spread": 17.38,
    "frozen": false
   },
   "2026_15_JAX_HOU": {
@@ -4159,7 +4324,7 @@
    "pAway": 0.6341,
    "expHome": 19,
    "expAway": 24,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": -4.47,
    "frozen": false
   },
@@ -4172,7 +4337,7 @@
    "pAway": 0.436,
    "expHome": 22,
    "expAway": 20,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 2.01,
    "frozen": false
   },
@@ -4185,7 +4350,7 @@
    "pAway": 0.267,
    "expHome": 25,
    "expAway": 17,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 7.92,
    "frozen": false
   },
@@ -4198,7 +4363,7 @@
    "pAway": 0.2349,
    "expHome": 27,
    "expAway": 18,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 9.21,
    "frozen": false
   },
@@ -4211,7 +4376,7 @@
    "pAway": 0.5958,
    "expHome": 22,
    "expAway": 25,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": -3.18,
    "frozen": false
   },
@@ -4224,7 +4389,7 @@
    "pAway": 0.3147,
    "expHome": 25,
    "expAway": 19,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 6.13,
    "frozen": false
   },
@@ -4233,12 +4398,12 @@
    "home": "Arizona Cardinals",
    "away": "New York Jets",
    "kickoff": "2026-12-20T21:05:00Z",
-   "pHome": 0.4118,
-   "pAway": 0.5842,
-   "expHome": 23,
-   "expAway": 25,
-   "computedAt": "2026-12-15T15:16:19Z",
-   "spread": -2.8,
+   "pHome": 0.3681,
+   "pAway": 0.6279,
+   "expHome": 21,
+   "expAway": 26,
+   "computedAt": "2026-12-16T08:22:26Z",
+   "spread": -4.26,
    "frozen": false
   },
   "2026_15_DAL_LA": {
@@ -4246,12 +4411,12 @@
    "home": "Los Angeles Rams",
    "away": "Dallas Cowboys",
    "kickoff": "2026-12-20T21:25:00Z",
-   "pHome": 0.6203,
-   "pAway": 0.3757,
-   "expHome": 28,
+   "pHome": 0.6599,
+   "pAway": 0.3361,
+   "expHome": 30,
    "expAway": 24,
-   "computedAt": "2026-12-15T15:16:19Z",
-   "spread": 4.01,
+   "computedAt": "2026-12-16T08:22:26Z",
+   "spread": 5.37,
    "frozen": false
   },
   "2026_15_DEN_LV": {
@@ -4263,7 +4428,7 @@
    "pAway": 0.6986,
    "expHome": 22,
    "expAway": 29,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": -6.77,
    "frozen": false
   },
@@ -4272,12 +4437,12 @@
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
    "kickoff": "2026-12-21T01:20:00Z",
-   "pHome": 0.6117,
-   "pAway": 0.3843,
-   "expHome": 23,
+   "pHome": 0.6352,
+   "pAway": 0.3608,
+   "expHome": 24,
    "expAway": 20,
-   "computedAt": "2026-12-15T15:16:19Z",
-   "spread": 3.72,
+   "computedAt": "2026-12-16T08:22:26Z",
+   "spread": 4.51,
    "frozen": false
   },
   "2026_15_NE_KC": {
@@ -4289,7 +4454,7 @@
    "pAway": 0.2135,
    "expHome": 24,
    "expAway": 14,
-   "computedAt": "2026-12-15T15:16:19Z",
+   "computedAt": "2026-12-16T08:22:26Z",
    "spread": 10.13,
    "frozen": false
   }
