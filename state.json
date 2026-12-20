@@ -372,12 +372,12 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "défenseur de ligne titulaire (Karl Brooks, genou)",
+     "pos": "défenseur de ligne titulaire (Karl Brooks, genou, rapport précédent)",
      "gp": 13
     },
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Brandon Cisse, cheville)",
+     "pos": "cornerback titulaire (Brandon Cisse, cheville, rapport précédent)",
      "lane": "pass",
      "gp": 13
     },
@@ -405,33 +405,7 @@
      "gp": 2
     }
    ],
-   "watch": [
-    {
-     "name": "Josh Jacobs",
-     "pos": "coureur",
-     "etat": "entraînement limité",
-     "why": "doigt"
-    },
-    {
-     "name": "Aaron Banks",
-     "pos": "garde gauche",
-     "etat": "incertain pour le match",
-     "why": "coude"
-    },
-    {
-     "name": "Micah Parsons",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
-     "name": "Lukas Van Ness",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "orteil"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Houston Texans": {
@@ -526,12 +500,6 @@
      "pos": "cornerback titulaire (Sauce Gardner, IR)",
      "lane": "pass",
      "gp": 11
-    },
-    {
-     "tier": "rotation",
-     "pos": "edge rusher titulaire (Micheal Clemons, IR)",
-     "lane": "pass",
-     "gp": 2
     }
    ],
    "offAbsences": [
@@ -661,7 +629,7 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "safety titulaire (Dante Trader Jr., aine)",
+     "pos": "safety titulaire (Dante Trader Jr., aine, rapport précédent)",
      "gp": 12
     },
     {
@@ -706,23 +674,7 @@
      "gp": 3
     }
    ],
-   "qbOut": true,
-   "qbTier": "titulaire",
-   "qbGp": 8,
-   "qbName": "Malik Willis",
-   "qbWhy": "IR",
-   "qbReplacementTier": "limite",
-   "qbReplacementName": "Kyle McCord",
-   "qbReplacementStarts": 5,
-   "watch": [
-    {
-     "name": "Ollie Gordon II",
-     "pos": "coureur",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "New Orleans Saints": {
@@ -1362,10 +1314,10 @@
      "gp": 11
     },
     {
-     "tier": "elite",
-     "pos": "garde gauche titulaire (Peter Skoronski, IR)",
+     "tier": "titulaire",
+     "pos": "garde gauche titulaire (Jackson Slater, IR)",
      "lane": "line",
-     "gp": 8
+     "gp": 1
     }
    ],
    "defAbsences": [
@@ -1382,6 +1334,12 @@
     }
    ],
    "watch": [
+    {
+     "name": "Peter Skoronski",
+     "pos": "garde gauche",
+     "etat": "incertain pour le match",
+     "why": "ischio-jambiers"
+    },
     {
      "name": "JC Latham",
      "pos": "ailier droit",
@@ -4557,7 +4515,7 @@
    "expAway": 32,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": -6.44,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_MIA_GB": {
    "week": 15,
@@ -4570,7 +4528,10 @@
    "expAway": 15,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": 12.78,
-   "frozen": false
+   "frozen": true,
+   "homeScore": 28,
+   "awayScore": 7,
+   "correct": true
   },
   "2026_15_JAX_HOU": {
    "week": 15,
@@ -4583,7 +4544,7 @@
    "expAway": 19,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": 1.59,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_CLE_NYG": {
    "week": 15,
@@ -4596,7 +4557,7 @@
    "expAway": 19,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": -0.3,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_BAL_PIT": {
    "week": 15,
@@ -4609,7 +4570,7 @@
    "expAway": 18,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": 7.92,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_NO_TB": {
    "week": 15,
@@ -4622,7 +4583,7 @@
    "expAway": 18,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": 8.96,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_IND_TEN": {
    "week": 15,
@@ -4635,7 +4596,7 @@
    "expAway": 25,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": -0.93,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_ATL_WAS": {
    "week": 15,
@@ -4648,7 +4609,7 @@
    "expAway": 19,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": 6.79,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_NYJ_ARI": {
    "week": 15,
@@ -4661,7 +4622,7 @@
    "expAway": 25,
    "computedAt": "2026-12-20T16:50:11Z",
    "spread": -3.69,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_DAL_LA": {
    "week": 15,
@@ -4672,7 +4633,7 @@
    "pAway": 0.3774,
    "expHome": 29,
    "expAway": 25,
-   "computedAt": "2026-12-20T16:50:11Z",
+   "computedAt": "2026-12-20T21:05:32Z",
    "spread": 3.95,
    "frozen": false
   },
@@ -4685,7 +4646,7 @@
    "pAway": 0.6875,
    "expHome": 22,
    "expAway": 29,
-   "computedAt": "2026-12-20T16:50:11Z",
+   "computedAt": "2026-12-20T21:05:32Z",
    "spread": -6.36,
    "frozen": false
   },
@@ -4698,7 +4659,7 @@
    "pAway": 0.3242,
    "expHome": 24,
    "expAway": 18,
-   "computedAt": "2026-12-20T16:50:11Z",
+   "computedAt": "2026-12-20T21:05:32Z",
    "spread": 5.79,
    "frozen": false
   },
@@ -4711,7 +4672,7 @@
    "pAway": 0.2135,
    "expHome": 24,
    "expAway": 14,
-   "computedAt": "2026-12-20T16:50:11Z",
+   "computedAt": "2026-12-20T21:05:32Z",
    "spread": 10.13,
    "frozen": false
   }
