@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T16:17:31Z",
+ "maj": "2026-12-20T00:58:00Z",
  "credits_restants": null,
  "matchs": [
   {
@@ -136,109 +136,95 @@
    "cote_ext": 1.09
   },
   {
-   "dom": "PHI",
-   "ext": "SEA",
-   "debut": "2026-12-19T22:00:00Z",
-   "cote_dom": 3.8,
-   "cote_ext": 1.23
-  },
-  {
-   "dom": "BUF",
-   "ext": "CHI",
-   "debut": "2026-12-20T01:20:00Z",
-   "cote_dom": 1.75,
-   "cote_ext": 1.95
-  },
-  {
    "dom": "WAS",
    "ext": "ATL",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.38,
-   "cote_ext": 2.8
+   "pin_dom": 1.4,
+   "pin_ext": 3.13
   },
   {
    "dom": "PIT",
    "ext": "BAL",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.62,
-   "cote_ext": 2.15
+   "pin_dom": 1.7,
+   "pin_ext": 2.26
   },
   {
    "dom": "CAR",
    "ext": "CIN",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 2.45,
-   "cote_ext": 1.5
+   "pin_dom": 2.56,
+   "pin_ext": 1.56
   },
   {
    "dom": "NYG",
    "ext": "CLE",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.62,
-   "cote_ext": 2.15
+   "pin_dom": 1.65,
+   "pin_ext": 2.36
   },
   {
    "dom": "GB",
    "ext": "MIA",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.06,
-   "cote_ext": 7.5
+   "pin_dom": 1.11,
+   "pin_ext": 7.29
   },
   {
    "dom": "HOU",
    "ext": "JAX",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.9,
-   "cote_ext": 1.8
+   "pin_dom": 1.5,
+   "pin_ext": 2.74
   },
   {
    "dom": "TEN",
    "ext": "IND",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.68,
-   "cote_ext": 2.05
+   "pin_dom": 2.04,
+   "pin_ext": 1.86
   },
   {
    "dom": "TB",
    "ext": "NO",
    "debut": "2026-12-20T18:00:00Z",
-   "cote_dom": 1.38,
-   "cote_ext": 2.85
+   "pin_dom": 1.34,
+   "pin_ext": 3.5
   },
   {
    "dom": "ARI",
    "ext": "NYJ",
    "debut": "2026-12-20T21:05:00Z",
-   "cote_dom": 2.35,
-   "cote_ext": 1.55
+   "pin_dom": 2.86,
+   "pin_ext": 1.47
   },
   {
    "dom": "LA",
    "ext": "DAL",
    "debut": "2026-12-20T21:25:00Z",
-   "cote_dom": 1.35,
-   "cote_ext": 3.0
+   "pin_dom": 1.51,
+   "pin_ext": 2.71
   },
   {
    "dom": "LV",
    "ext": "DEN",
    "debut": "2026-12-20T21:25:00Z",
-   "cote_dom": 2.6,
-   "cote_ext": 1.45
+   "pin_dom": 3.46,
+   "pin_ext": 1.34
   },
   {
    "dom": "MIN",
    "ext": "DET",
    "debut": "2026-12-21T01:20:00Z",
-   "cote_dom": 1.68,
-   "cote_ext": 2.05
+   "pin_dom": 1.48,
+   "pin_ext": 2.8
   },
   {
    "dom": "KC",
    "ext": "NE",
    "debut": "2026-12-22T01:15:00Z",
-   "cote_dom": 1.18,
-   "cote_ext": 4.3
+   "pin_dom": 1.16,
+   "pin_ext": 5.73
   }
  ]
 }

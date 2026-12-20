@@ -1269,7 +1269,7 @@ def generer_html(semaine_df, semaine, courante, hist_tab, matchs=None, sig=None,
 # =============================================================================
 # 9. M4 PRÉDICTEUR : même page que M3, % = cotes Betclic (ou marché) corrigées par les absences
 # =============================================================================
-VERSION_M4 = "2.1.0"                          # version de la page M4 (à augmenter à chaque modification)
+VERSION_M4 = "2.2.0"                          # version de la page M4 (à augmenter à chaque modification)
 SIGMA_M4 = 13.5                               # écart-type d'une marge NFL (pts), pour passer % <-> points
 DOSSIER_RACINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 POSTES_FR = {"RB": "running back", "WR": "receveur", "TE": "tight end"}
@@ -1339,28 +1339,18 @@ def patch_page_m4(page):
     if (vh !== null && va !== null) h += "<p>Value : <b>" + valTxt(vh) + " / " + valTxt(va) + "</b></p>";
     return h;
   }""")
-    rep('bookmakers=betclic_fr&apiKey=', 'bookmakers=betclic_fr,pinnacle&apiKey=')
-    i0 = page.find('      const bk = (ev.bookmakers || []).find((b) => b.key === "betclic_fr")')
-    i1 = page.find('    BKO = Object.assign({}, BKO, out);')
-    if i0 < 0 or i1 < 0:
-        print("  ⚠ M4 : bloc de lecture des cotes introuvable dans la page M3")
-    else:
-        page = page[:i0] + """      const g = games.find((x) => sameTeam(x.home, ev.home_team) && sameTeam(x.away, ev.away_team));
+    rep('bookmakers=betclic_fr,winamax_fr&apiKey=', 'bookmakers=betclic_fr,winamax_fr,pinnacle&apiKey=')
+    rep('    WKO = Object.assign({}, WKO, outW);', """    WKO = Object.assign({}, WKO, outW);
+    data.forEach((ev) => {                                  // cotes Pinnacle (probabilité de référence)
+      const g = games.find((x) => sameTeam(x.home, ev.home_team) && sameTeam(x.away, ev.away_team));
       if (!g) return;
-      const rd = (key) => {
-        const bk = (ev.bookmakers || []).find((b) => b.key === key), mk = bk && (bk.markets || []).find((m) => m.key === "h2h");
-        if (!mk) return null;
-        const ph = (mk.outcomes || []).find((o) => sameTeam(g.home, o.name)), pa = (mk.outcomes || []).find((o) => sameTeam(g.away, o.name));
-        return ph && pa && ph.price > 1 && pa.price > 1 ? { h: ph.price, a: pa.price } : null;
-      };
-      const b1 = rd("betclic_fr"), p1 = rd("pinnacle");
-      if (b1) out[g.id] = b1;
-      if (p1) pin[g.id] = p1;
-    });
-    PIN = Object.assign({}, PIN, pin);
-""" + page[i1:]
-    rep('    const out = {};\n    data.forEach((ev) => {', '    const out = {}, pin = {};\n    data.forEach((ev) => {')
-    rep('localStorage.setItem(ODDS_LS, JSON.stringify({ t: BKO_AT, o: BKO }));', 'localStorage.setItem(ODDS_LS, JSON.stringify({ t: BKO_AT, o: BKO, p: PIN }));')
+      const bk = (ev.bookmakers || []).find((b) => b.key === "pinnacle"), mk = bk && (bk.markets || []).find((m) => m.key === "h2h");
+      if (!mk) return;
+      if (g.kickoff && Date.parse(g.kickoff) <= Date.now() && PIN[g.id]) return;
+      const ph = (mk.outcomes || []).find((o) => sameTeam(g.home, o.name)), pa = (mk.outcomes || []).find((o) => sameTeam(g.away, o.name));
+      if (ph && pa && ph.price > 1 && pa.price > 1) PIN[g.id] = { h: ph.price, a: pa.price };
+    });""")
+    rep('localStorage.setItem(ODDS_LS, JSON.stringify({ t: BKO_AT, o: BKO, w: WKO }));', 'localStorage.setItem(ODDS_LS, JSON.stringify({ t: BKO_AT, o: BKO, w: WKO, p: PIN }));')
     rep('    refreshOddsViews();\n  }\n  document.addEventListener("click", (e) => {\n    if (e.target.closest && e.target.closest("#updBtn")) fetchBetclic(true);',
         '    applyPin();\n    refreshOddsViews();\n    renderRecap();\n    try { render(); } catch (e) {}\n  }\n  document.addEventListener("click", (e) => {\n    if (e.target.closest && e.target.closest("#updBtn")) fetchBetclic(true);')
     rep('D = r.data; applyLocks();', 'D = r.data; applyPin(); applyLocks();')
