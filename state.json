@@ -859,12 +859,12 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "tight end titulaire (Dallas Goedert, épaule)",
+     "pos": "tight end titulaire (Dallas Goedert, épaule, rapport précédent)",
      "gp": 9
     },
     {
      "tier": "titulaire",
-     "pos": "receveur titulaire (Darius Cooper, genou)",
+     "pos": "receveur titulaire (Darius Cooper, genou, rapport précédent)",
      "lane": "pass",
      "gp": 13
     },
@@ -878,7 +878,7 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Riq Woolen, quadriceps)",
+     "pos": "cornerback titulaire (Riq Woolen, quadriceps, rapport précédent)",
      "lane": "pass",
      "gp": 11
     },
@@ -907,47 +907,21 @@
    "qbWhy": "IR",
    "qbReplacementTier": "standard",
    "qbReplacementName": "Joe Milton III",
-   "qbReplacementStarts": 6,
-   "watch": [
-    {
-     "name": "Jonathan Jones",
-     "pos": "cornerback",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    },
-    {
-     "name": "Jalen Carter",
-     "pos": "défenseur de ligne",
-     "etat": "entraînement limité",
-     "why": "cou"
-    },
-    {
-     "name": "Drew Kendall",
-     "pos": "centre",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    },
-    {
-     "name": "Jihaad Campbell",
-     "pos": "linebacker",
-     "etat": "entraînement limité",
-     "why": "genou"
-    }
-   ],
-   "injReport": "final",
+   "qbReplacementStarts": 7,
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Seattle Seahawks": {
    "defAbsences": [
     {
      "tier": "rotation",
-     "pos": "edge rusher titulaire (DeMarcus Lawrence, épaule)",
+     "pos": "edge rusher titulaire (DeMarcus Lawrence, épaule, rapport précédent)",
      "lane": "pass",
      "gp": 13
     },
     {
      "tier": "titulaire",
-     "pos": "safety titulaire (Ty Okada, genou)",
+     "pos": "safety titulaire (Ty Okada, genou, rapport précédent)",
      "gp": 9
     }
    ],
@@ -959,21 +933,7 @@
      "gp": 5
     }
    ],
-   "watch": [
-    {
-     "name": "Quenton Nelson",
-     "pos": "garde gauche",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
-     "name": "Zach Charbonnet",
-     "pos": "coureur",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "San Francisco 49ers": {
@@ -4617,7 +4577,10 @@
    "expAway": 28,
    "computedAt": "2026-12-19T20:53:03Z",
    "spread": -12.41,
-   "frozen": true
+   "frozen": true,
+   "homeScore": 17,
+   "awayScore": 25,
+   "correct": true
   },
   "2026_15_CHI_BUF": {
    "week": 15,
@@ -4630,7 +4593,7 @@
    "expAway": 25,
    "computedAt": "2026-12-19T23:43:25Z",
    "spread": 4.93,
-   "frozen": false
+   "frozen": true
   },
   "2026_15_CIN_CAR": {
    "week": 15,
@@ -4641,7 +4604,7 @@
    "pAway": 0.6897,
    "expHome": 26,
    "expAway": 32,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": -6.44,
    "frozen": false
   },
@@ -4654,7 +4617,7 @@
    "pAway": 0.1581,
    "expHome": 28,
    "expAway": 15,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 12.78,
    "frozen": false
   },
@@ -4667,7 +4630,7 @@
    "pAway": 0.4487,
    "expHome": 20,
    "expAway": 19,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 1.59,
    "frozen": false
   },
@@ -4680,7 +4643,7 @@
    "pAway": 0.5073,
    "expHome": 19,
    "expAway": 19,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": -0.3,
    "frozen": false
   },
@@ -4693,7 +4656,7 @@
    "pAway": 0.2669,
    "expHome": 26,
    "expAway": 18,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 7.92,
    "frozen": false
   },
@@ -4706,7 +4669,7 @@
    "pAway": 0.2409,
    "expHome": 27,
    "expAway": 18,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 8.96,
    "frozen": false
   },
@@ -4719,7 +4682,7 @@
    "pAway": 0.5268,
    "expHome": 24,
    "expAway": 25,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": -0.93,
    "frozen": false
   },
@@ -4732,7 +4695,7 @@
    "pAway": 0.2969,
    "expHome": 26,
    "expAway": 19,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 6.79,
    "frozen": false
   },
@@ -4745,7 +4708,7 @@
    "pAway": 0.6108,
    "expHome": 21,
    "expAway": 25,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": -3.69,
    "frozen": false
   },
@@ -4758,7 +4721,7 @@
    "pAway": 0.3774,
    "expHome": 29,
    "expAway": 25,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 3.95,
    "frozen": false
   },
@@ -4771,7 +4734,7 @@
    "pAway": 0.6875,
    "expHome": 22,
    "expAway": 29,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": -6.36,
    "frozen": false
   },
@@ -4784,7 +4747,7 @@
    "pAway": 0.3242,
    "expHome": 24,
    "expAway": 18,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 5.79,
    "frozen": false
   },
@@ -4797,7 +4760,7 @@
    "pAway": 0.2135,
    "expHome": 24,
    "expAway": 14,
-   "computedAt": "2026-12-19T23:43:25Z",
+   "computedAt": "2026-12-20T03:41:04Z",
    "spread": 10.13,
    "frozen": false
   }
