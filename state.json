@@ -240,7 +240,7 @@
    "offAbsences": [
     {
      "tier": "rotation",
-     "pos": "coureur titulaire (Isiah Pacheco, cheville)",
+     "pos": "coureur titulaire (Isiah Pacheco, cheville, rapport précédent)",
      "lane": "rush",
      "gp": 1
     },
@@ -252,7 +252,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "ailier droit titulaire (Blake Miller, genou)",
+     "pos": "ailier droit titulaire (Blake Miller, genou, rapport précédent)",
      "lane": "line",
      "gp": 12
     },
@@ -266,7 +266,7 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Thomas Harper, cheville)",
+     "pos": "cornerback titulaire (Thomas Harper, cheville, rapport précédent)",
      "lane": "pass",
      "gp": 2
     },
@@ -293,15 +293,7 @@
      "gp": 7
     }
    ],
-   "watch": [
-    {
-     "name": "Jahmyr Gibbs",
-     "pos": "coureur",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Green Bay Packers": {
@@ -1024,15 +1016,7 @@
      "gp": 12
     }
    ],
-   "watch": [
-    {
-     "name": "T.J. Hockenson",
-     "pos": "tight end",
-     "etat": "incertain pour le match",
-     "why": "poitrine"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Kansas City Chiefs": {
@@ -4451,7 +4435,10 @@
    "expAway": 18,
    "computedAt": "2026-12-20T21:05:32Z",
    "spread": 5.79,
-   "frozen": true
+   "frozen": true,
+   "homeScore": 24,
+   "awayScore": 27,
+   "correct": false
   },
   "2026_15_NE_KC": {
    "week": 15,
@@ -4462,7 +4449,7 @@
    "pAway": 0.2135,
    "expHome": 24,
    "expAway": 14,
-   "computedAt": "2026-12-21T03:58:28Z",
+   "computedAt": "2026-12-21T14:14:55Z",
    "spread": 10.13,
    "frozen": false
   }
