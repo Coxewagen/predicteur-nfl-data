@@ -973,25 +973,11 @@
    "qbTier": "elite",
    "qbGp": 10,
    "qbName": "Drake Maye",
-   "qbWhy": "péroné",
+   "qbWhy": "péroné, rapport précédent",
    "qbReplacementTier": "standard",
    "qbReplacementName": "Tommy DeVito",
-   "qbReplacementStarts": 13,
-   "watch": [
-    {
-     "name": "Tommy DeVito",
-     "pos": "quarterback",
-     "etat": "incertain pour le match",
-     "why": "poitrine"
-    },
-    {
-     "name": "DeMario Douglas",
-     "pos": "receveur",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "qbReplacementStarts": 14,
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Minnesota Vikings": {
@@ -1042,15 +1028,7 @@
      "gp": 0
     }
    ],
-   "watch": [
-    {
-     "name": "Jaylon Moore",
-     "pos": "ailier droit",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 15
   },
   "Buffalo Bills": {
@@ -4451,6 +4429,217 @@
    "expAway": 14,
    "computedAt": "2026-12-21T22:23:04Z",
    "spread": 10.13,
+   "frozen": true,
+   "homeScore": 20,
+   "awayScore": 23,
+   "correct": false
+  },
+  "2026_16_HOU_PHI": {
+   "week": 16,
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "kickoff": "2026-12-25T01:15:00Z",
+   "pHome": 0.2646,
+   "pAway": 0.7314,
+   "expHome": 18,
+   "expAway": 26,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": -8.01,
+   "frozen": false
+  },
+  "2026_16_GB_CHI": {
+   "week": 16,
+   "home": "Chicago Bears",
+   "away": "Green Bay Packers",
+   "kickoff": "2026-12-25T18:00:00Z",
+   "pHome": 0.6545,
+   "pAway": 0.3415,
+   "expHome": 27,
+   "expAway": 22,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 5.18,
+   "frozen": false
+  },
+  "2026_16_BUF_DEN": {
+   "week": 16,
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
+   "kickoff": "2026-12-25T21:30:00Z",
+   "pHome": 0.4997,
+   "pAway": 0.4963,
+   "expHome": 26,
+   "expAway": 26,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 0.06,
+   "frozen": false
+  },
+  "2026_16_LA_SEA": {
+   "week": 16,
+   "home": "Seattle Seahawks",
+   "away": "Los Angeles Rams",
+   "kickoff": "2026-12-26T01:15:00Z",
+   "pHome": 0.7025,
+   "pAway": 0.2935,
+   "expHome": 24,
+   "expAway": 17,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 6.91,
+   "frozen": false
+  },
+  "2026_16_CIN_IND": {
+   "week": 16,
+   "home": "Indianapolis Colts",
+   "away": "Cincinnati Bengals",
+   "kickoff": "2026-12-26T21:30:00Z",
+   "pHome": 0.299,
+   "pAway": 0.697,
+   "expHome": 22,
+   "expAway": 29,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": -6.71,
+   "frozen": false
+  },
+  "2026_16_WAS_MIN": {
+   "week": 16,
+   "home": "Minnesota Vikings",
+   "away": "Washington Commanders",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "pHome": 0.682,
+   "pAway": 0.314,
+   "expHome": 22,
+   "expAway": 16,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 6.16,
+   "frozen": false
+  },
+  "2026_16_TB_ATL": {
+   "week": 16,
+   "home": "Atlanta Falcons",
+   "away": "Tampa Bay Buccaneers",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.4423,
+   "pAway": 0.5537,
+   "expHome": 22,
+   "expAway": 23,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": -1.8,
+   "frozen": false
+  },
+  "2026_16_CLE_BAL": {
+   "week": 16,
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.523,
+   "pAway": 0.473,
+   "expHome": 21,
+   "expAway": 21,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 0.81,
+   "frozen": false
+  },
+  "2026_16_LAC_MIA": {
+   "week": 16,
+   "home": "Miami Dolphins",
+   "away": "Los Angeles Chargers",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.3601,
+   "pAway": 0.6359,
+   "expHome": 18,
+   "expAway": 22,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": -4.54,
+   "frozen": false
+  },
+  "2026_16_ARI_NO": {
+   "week": 16,
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.669,
+   "pAway": 0.327,
+   "expHome": 27,
+   "expAway": 22,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 5.69,
+   "frozen": false
+  },
+  "2026_16_NE_NYJ": {
+   "week": 16,
+   "home": "New York Jets",
+   "away": "New England Patriots",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.5919,
+   "pAway": 0.4041,
+   "expHome": 22,
+   "expAway": 19,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 3.06,
+   "frozen": false
+  },
+  "2026_16_CAR_PIT": {
+   "week": 16,
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers",
+   "kickoff": "2026-12-27T18:00:00Z",
+   "pHome": 0.6439,
+   "pAway": 0.3521,
+   "expHome": 27,
+   "expAway": 22,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 4.81,
+   "frozen": false
+  },
+  "2026_16_TEN_LV": {
+   "week": 16,
+   "home": "Las Vegas Raiders",
+   "away": "Tennessee Titans",
+   "kickoff": "2026-12-27T21:05:00Z",
+   "pHome": 0.621,
+   "pAway": 0.375,
+   "expHome": 28,
+   "expAway": 24,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 4.03,
+   "frozen": false
+  },
+  "2026_16_SF_KC": {
+   "week": 16,
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "kickoff": "2026-12-27T21:25:00Z",
+   "pHome": 0.5569,
+   "pAway": 0.4391,
+   "expHome": 24,
+   "expAway": 22,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 1.9,
+   "frozen": false
+  },
+  "2026_16_JAX_DAL": {
+   "week": 16,
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "kickoff": "2026-12-28T01:20:00Z",
+   "pHome": 0.3982,
+   "pAway": 0.5978,
+   "expHome": 24,
+   "expAway": 27,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": -3.25,
+   "frozen": false
+  },
+  "2026_16_NYG_DET": {
+   "week": 16,
+   "home": "Detroit Lions",
+   "away": "New York Giants",
+   "kickoff": "2026-12-29T01:15:00Z",
+   "pHome": 0.7037,
+   "pAway": 0.2923,
+   "expHome": 28,
+   "expAway": 21,
+   "computedAt": "2026-12-22T05:35:19Z",
+   "spread": 6.96,
    "frozen": false
   }
  }
