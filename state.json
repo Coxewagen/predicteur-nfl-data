@@ -1005,32 +1005,6 @@
    "injReport": "provisoire",
    "injWeek": 15
   },
-  "Kansas City Chiefs": {
-   "defAbsences": [
-    {
-     "tier": "titulaire",
-     "pos": "cornerback titulaire (L'Jarius Sneed, IR)",
-     "lane": "pass",
-     "gp": 6
-    }
-   ],
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "receveur titulaire (Tyquan Thornton, IR)",
-     "lane": "pass",
-     "gp": 4
-    },
-    {
-     "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Josh Simmons, IR)",
-     "lane": "line",
-     "gp": 0
-    }
-   ],
-   "injReport": "provisoire",
-   "injWeek": 15
-  },
   "Buffalo Bills": {
    "defAbsences": [
     {
@@ -1058,6 +1032,24 @@
      "pos": "garde droit titulaire (TJ Bass, IR)",
      "lane": "line",
      "gp": 7
+    }
+   ],
+   "injReport": "provisoire",
+   "injWeek": 15
+  },
+  "Kansas City Chiefs": {
+   "offAbsences": [
+    {
+     "tier": "rotation",
+     "pos": "receveur titulaire (Tyquan Thornton, IR)",
+     "lane": "pass",
+     "gp": 4
+    },
+    {
+     "tier": "titulaire",
+     "pos": "ailier gauche titulaire (Josh Simmons, IR)",
+     "lane": "line",
+     "gp": 0
     }
    ],
    "injReport": "provisoire",
@@ -4443,7 +4435,7 @@
    "pAway": 0.7314,
    "expHome": 18,
    "expAway": 26,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": -8.01,
    "frozen": false
   },
@@ -4456,7 +4448,7 @@
    "pAway": 0.3415,
    "expHome": 27,
    "expAway": 22,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 5.18,
    "frozen": false
   },
@@ -4469,7 +4461,7 @@
    "pAway": 0.4963,
    "expHome": 26,
    "expAway": 26,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 0.06,
    "frozen": false
   },
@@ -4482,7 +4474,7 @@
    "pAway": 0.2935,
    "expHome": 24,
    "expAway": 17,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 6.91,
    "frozen": false
   },
@@ -4495,7 +4487,7 @@
    "pAway": 0.697,
    "expHome": 22,
    "expAway": 29,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": -6.71,
    "frozen": false
   },
@@ -4508,7 +4500,7 @@
    "pAway": 0.314,
    "expHome": 22,
    "expAway": 16,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 6.16,
    "frozen": false
   },
@@ -4521,7 +4513,7 @@
    "pAway": 0.5537,
    "expHome": 22,
    "expAway": 23,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": -1.8,
    "frozen": false
   },
@@ -4534,7 +4526,7 @@
    "pAway": 0.473,
    "expHome": 21,
    "expAway": 21,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 0.81,
    "frozen": false
   },
@@ -4547,7 +4539,7 @@
    "pAway": 0.6359,
    "expHome": 18,
    "expAway": 22,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": -4.54,
    "frozen": false
   },
@@ -4560,7 +4552,7 @@
    "pAway": 0.327,
    "expHome": 27,
    "expAway": 22,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 5.69,
    "frozen": false
   },
@@ -4573,7 +4565,7 @@
    "pAway": 0.4041,
    "expHome": 22,
    "expAway": 19,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 3.06,
    "frozen": false
   },
@@ -4586,7 +4578,7 @@
    "pAway": 0.3521,
    "expHome": 27,
    "expAway": 22,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 4.81,
    "frozen": false
   },
@@ -4599,7 +4591,7 @@
    "pAway": 0.375,
    "expHome": 28,
    "expAway": 24,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 4.03,
    "frozen": false
   },
@@ -4608,12 +4600,12 @@
    "home": "Kansas City Chiefs",
    "away": "San Francisco 49ers",
    "kickoff": "2026-12-27T21:25:00Z",
-   "pHome": 0.5569,
-   "pAway": 0.4391,
+   "pHome": 0.5665,
+   "pAway": 0.4295,
    "expHome": 24,
    "expAway": 22,
-   "computedAt": "2026-12-22T05:35:19Z",
-   "spread": 1.9,
+   "computedAt": "2026-12-22T13:29:35Z",
+   "spread": 2.22,
    "frozen": false
   },
   "2026_16_JAX_DAL": {
@@ -4625,7 +4617,7 @@
    "pAway": 0.5978,
    "expHome": 24,
    "expAway": 27,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": -3.25,
    "frozen": false
   },
@@ -4638,7 +4630,7 @@
    "pAway": 0.2923,
    "expHome": 28,
    "expAway": 21,
-   "computedAt": "2026-12-22T05:35:19Z",
+   "computedAt": "2026-12-22T13:29:35Z",
    "spread": 6.96,
    "frozen": false
   }
