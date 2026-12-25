@@ -5034,7 +5034,7 @@
    "expAway": 22,
    "computedAt": "2026-12-25T09:53:34Z",
    "spread": 6.33,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_BUF_DEN": {
    "week": 16,
@@ -5045,7 +5045,7 @@
    "pAway": 0.5255,
    "expHome": 27,
    "expAway": 28,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": -0.89,
    "frozen": false
   },
@@ -5058,7 +5058,7 @@
    "pAway": 0.3182,
    "expHome": 23,
    "expAway": 17,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 6.01,
    "frozen": false
   },
@@ -5071,7 +5071,7 @@
    "pAway": 0.708,
    "expHome": 23,
    "expAway": 30,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": -7.12,
    "frozen": false
   },
@@ -5084,7 +5084,7 @@
    "pAway": 0.2813,
    "expHome": 23,
    "expAway": 16,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 7.37,
    "frozen": false
   },
@@ -5097,7 +5097,7 @@
    "pAway": 0.4269,
    "expHome": 24,
    "expAway": 21,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 2.31,
    "frozen": false
   },
@@ -5110,7 +5110,7 @@
    "pAway": 0.4821,
    "expHome": 21,
    "expAway": 21,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 0.51,
    "frozen": false
   },
@@ -5123,7 +5123,7 @@
    "pAway": 0.6359,
    "expHome": 18,
    "expAway": 22,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": -4.54,
    "frozen": false
   },
@@ -5136,7 +5136,7 @@
    "pAway": 0.2826,
    "expHome": 27,
    "expAway": 20,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 7.32,
    "frozen": false
   },
@@ -5149,7 +5149,7 @@
    "pAway": 0.4041,
    "expHome": 22,
    "expAway": 19,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 3.06,
    "frozen": false
   },
@@ -5162,7 +5162,7 @@
    "pAway": 0.3798,
    "expHome": 27,
    "expAway": 23,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 3.87,
    "frozen": false
   },
@@ -5175,7 +5175,7 @@
    "pAway": 0.375,
    "expHome": 28,
    "expAway": 24,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 4.03,
    "frozen": false
   },
@@ -5188,7 +5188,7 @@
    "pAway": 0.4295,
    "expHome": 24,
    "expAway": 22,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 2.22,
    "frozen": false
   },
@@ -5201,7 +5201,7 @@
    "pAway": 0.6964,
    "expHome": 24,
    "expAway": 30,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": -6.68,
    "frozen": false
   },
@@ -5214,7 +5214,7 @@
    "pAway": 0.2932,
    "expHome": 28,
    "expAway": 21,
-   "computedAt": "2026-12-25T09:53:34Z",
+   "computedAt": "2026-12-25T18:19:42Z",
    "spread": 6.92,
    "frozen": false
   }
