@@ -155,7 +155,7 @@
    "defAbsences": [
     {
      "tier": "rotation",
-     "pos": "cornerback titulaire (Kyler Gordon, ischio-jambiers)",
+     "pos": "cornerback titulaire (Kyler Gordon, ischio-jambiers, rapport précédent)",
      "lane": "pass",
      "gp": 5
     },
@@ -189,39 +189,7 @@
      "gp": 5
     }
    ],
-   "watch": [
-    {
-     "name": "Cam Lewis",
-     "pos": "safety",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    },
-    {
-     "name": "Jonah Jackson",
-     "pos": "garde droit",
-     "etat": "entraînement limité",
-     "why": "cheville"
-    },
-    {
-     "name": "Austin Booker",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "oblique"
-    },
-    {
-     "name": "Colston Loveland",
-     "pos": "tight end",
-     "etat": "entraînement limité",
-     "why": "genou"
-    },
-    {
-     "name": "Dillon Thieneman",
-     "pos": "safety",
-     "etat": "incertain pour le match",
-     "why": "commotion"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 16
   },
   "Cincinnati Bengals": {
@@ -365,7 +333,7 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Brandon Cisse, cheville)",
+     "pos": "cornerback titulaire (Brandon Cisse, cheville, rapport précédent)",
      "lane": "pass",
      "gp": 13
     },
@@ -398,27 +366,7 @@
      "gp": 2
     }
    ],
-   "watch": [
-    {
-     "name": "Josh Jacobs",
-     "pos": "coureur",
-     "etat": "entraînement limité",
-     "why": "doigt"
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "receveur",
-     "etat": "entraînement limité",
-     "why": "quadriceps"
-    },
-    {
-     "name": "Lukas Van Ness",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "orteil"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 16
   },
   "Houston Texans": {
@@ -5034,7 +4982,10 @@
    "expAway": 22,
    "computedAt": "2026-12-25T09:53:34Z",
    "spread": 6.33,
-   "frozen": true
+   "frozen": true,
+   "homeScore": 21,
+   "awayScore": 19,
+   "correct": true
   },
   "2026_16_BUF_DEN": {
    "week": 16,
@@ -5047,7 +4998,7 @@
    "expAway": 28,
    "computedAt": "2026-12-25T18:19:42Z",
    "spread": -0.89,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_LA_SEA": {
    "week": 16,
@@ -5058,7 +5009,7 @@
    "pAway": 0.3182,
    "expHome": 23,
    "expAway": 17,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 6.01,
    "frozen": false
   },
@@ -5071,7 +5022,7 @@
    "pAway": 0.708,
    "expHome": 23,
    "expAway": 30,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": -7.12,
    "frozen": false
   },
@@ -5084,7 +5035,7 @@
    "pAway": 0.2813,
    "expHome": 23,
    "expAway": 16,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 7.37,
    "frozen": false
   },
@@ -5097,7 +5048,7 @@
    "pAway": 0.4269,
    "expHome": 24,
    "expAway": 21,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 2.31,
    "frozen": false
   },
@@ -5110,7 +5061,7 @@
    "pAway": 0.4821,
    "expHome": 21,
    "expAway": 21,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 0.51,
    "frozen": false
   },
@@ -5123,7 +5074,7 @@
    "pAway": 0.6359,
    "expHome": 18,
    "expAway": 22,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": -4.54,
    "frozen": false
   },
@@ -5136,7 +5087,7 @@
    "pAway": 0.2826,
    "expHome": 27,
    "expAway": 20,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 7.32,
    "frozen": false
   },
@@ -5149,7 +5100,7 @@
    "pAway": 0.4041,
    "expHome": 22,
    "expAway": 19,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 3.06,
    "frozen": false
   },
@@ -5162,7 +5113,7 @@
    "pAway": 0.3798,
    "expHome": 27,
    "expAway": 23,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 3.87,
    "frozen": false
   },
@@ -5175,7 +5126,7 @@
    "pAway": 0.375,
    "expHome": 28,
    "expAway": 24,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 4.03,
    "frozen": false
   },
@@ -5188,7 +5139,7 @@
    "pAway": 0.4295,
    "expHome": 24,
    "expAway": 22,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 2.22,
    "frozen": false
   },
@@ -5201,7 +5152,7 @@
    "pAway": 0.6964,
    "expHome": 24,
    "expAway": 30,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": -6.68,
    "frozen": false
   },
@@ -5214,7 +5165,7 @@
    "pAway": 0.2932,
    "expHome": 28,
    "expAway": 21,
-   "computedAt": "2026-12-25T18:19:42Z",
+   "computedAt": "2026-12-26T00:54:22Z",
    "spread": 6.92,
    "frozen": false
   }
