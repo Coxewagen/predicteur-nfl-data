@@ -61,6 +61,11 @@
    "defAbsences": [
     {
      "tier": "titulaire",
+     "pos": "safety titulaire (Jaylinn Hawkins, dos)",
+     "gp": 8
+    },
+    {
+     "tier": "titulaire",
      "pos": "cornerback titulaire (Nate Wiggins, commotion)",
      "lane": "pass",
      "gp": 12
@@ -140,12 +145,6 @@
      "pos": "garde gauche titulaire (Brady Christensen, IR)",
      "lane": "line",
      "gp": 0
-    },
-    {
-     "tier": "titulaire",
-     "pos": "ailier gauche titulaire (Ikem Ekwonu, IR)",
-     "lane": "line",
-     "gp": 0
     }
    ],
    "defAbsences": [
@@ -185,6 +184,12 @@
      "pos": "garde gauche",
      "etat": "entraînement limité",
      "why": "cheville"
+    },
+    {
+     "name": "Ikem Ekwonu",
+     "pos": "ailier gauche",
+     "etat": "incertain pour le match",
+     "why": "genou"
     },
     {
      "name": "Devin Lloyd",
@@ -292,7 +297,7 @@
     {
      "name": "Quincy Williams",
      "pos": "linebacker",
-     "etat": "incertain pour le match",
+     "etat": "entraînement limité",
      "why": "commotion"
     }
    ],
@@ -323,33 +328,13 @@
    "injWeek": 16
   },
   "Detroit Lions": {
-   "offAbsences": [
-    {
-     "tier": "rotation",
-     "pos": "coureur titulaire (Isiah Pacheco, cheville, rapport précédent)",
-     "lane": "rush",
-     "gp": 1
-    },
-    {
-     "tier": "elite",
-     "pos": "ailier gauche titulaire (Penei Sewell, IR)",
-     "lane": "line",
-     "gp": 12
-    },
-    {
-     "tier": "titulaire",
-     "pos": "ailier droit titulaire (Blake Miller, genou, rapport précédent)",
-     "lane": "line",
-     "gp": 12
-    },
-    {
-     "tier": "titulaire",
-     "pos": "centre titulaire (Cade Mays, IR)",
-     "lane": "line",
-     "gp": 2
-    }
-   ],
    "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Thomas Harper, cheville)",
+     "lane": "pass",
+     "gp": 2
+    },
     {
      "tier": "titulaire",
      "pos": "cornerback titulaire (Avonte Maddox, IR)",
@@ -366,11 +351,25 @@
      "tier": "elite",
      "pos": "linebacker titulaire (Jack Campbell, IR)",
      "gp": 7
+    }
+   ],
+   "offAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "ailier droit titulaire (Blake Miller, genou)",
+     "lane": "line",
+     "gp": 12
+    },
+    {
+     "tier": "elite",
+     "pos": "ailier gauche titulaire (Penei Sewell, IR)",
+     "lane": "line",
+     "gp": 12
     },
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Thomas Harper, IR)",
-     "lane": "pass",
+     "pos": "centre titulaire (Cade Mays, IR)",
+     "lane": "line",
      "gp": 2
     }
    ],
@@ -378,12 +377,24 @@
     {
      "name": "Amon-Ra St. Brown",
      "pos": "receveur",
-     "etat": "entraînement limité",
+     "etat": "incertain pour le match",
      "why": "côtes"
+    },
+    {
+     "name": "Isiah Pacheco",
+     "pos": "coureur",
+     "etat": "incertain pour le match",
+     "why": "cheville"
+    },
+    {
+     "name": "Devin Cochran",
+     "pos": "ailier gauche",
+     "etat": "incertain pour le match",
+     "why": "genou"
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 15
+   "injReport": "final",
+   "injWeek": 16
   },
   "Green Bay Packers": {
    "defAbsences": [
@@ -805,6 +816,14 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Spencer Rattler",
    "qbReplacementStarts": 15,
+   "watch": [
+    {
+     "name": "Vernon Broughton",
+     "pos": "défenseur de ligne",
+     "etat": "incertain pour le match",
+     "why": "maladie"
+    }
+   ],
    "injReport": "final",
    "injWeek": 16
   },
@@ -812,7 +831,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "receveur titulaire (Darnell Mooney, genou, rapport précédent)",
+     "pos": "receveur titulaire (Darnell Mooney, genou)",
      "lane": "pass",
      "gp": 13
     },
@@ -824,12 +843,30 @@
     },
     {
      "tier": "titulaire",
+     "pos": "garde gauche titulaire (Jon Runyan, genou)",
+     "lane": "line",
+     "gp": 14
+    },
+    {
+     "tier": "titulaire",
      "pos": "centre titulaire (Bryan Hudson, IR)",
      "lane": "line",
      "gp": 10
     }
    ],
    "defAbsences": [
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Paulson Adebo, épaule)",
+     "lane": "pass",
+     "gp": 7
+    },
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Deonte Banks, commotion)",
+     "lane": "pass",
+     "gp": 12
+    },
     {
      "tier": "rotation",
      "pos": "défenseur de ligne titulaire (Roy Robertson-Harris, IR)",
@@ -867,34 +904,28 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "J.J. McCarthy",
    "qbReplacementStarts": 18,
-   "watch": [
+   "injReport": "final",
+   "injWeek": 16
+  },
+  "New York Jets": {
+   "offAbsences": [
     {
-     "name": "Jon Runyan",
-     "pos": "garde gauche",
-     "etat": "absent à l’entraînement",
-     "why": "genou"
-    },
-    {
-     "name": "Paulson Adebo",
-     "pos": "cornerback",
-     "etat": "absent à l’entraînement",
-     "why": "épaule"
-    },
-    {
-     "name": "Kayvon Thibodeaux",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "jaw"
-    },
-    {
-     "name": "Deonte Banks",
-     "pos": "cornerback",
-     "etat": "absent à l’entraînement",
-     "why": "commotion"
+     "tier": "titulaire",
+     "pos": "garde gauche titulaire (Dylan Parham, genou)",
+     "lane": "line",
+     "gp": 10
     }
    ],
-   "injReport": "provisoire",
-   "injWeek": 15
+   "watch": [
+    {
+     "name": "David Bailey",
+     "pos": "edge rusher",
+     "etat": "incertain pour le match",
+     "why": "ischio-jambiers"
+    }
+   ],
+   "injReport": "final",
+   "injWeek": 16
   },
   "Philadelphia Eagles": {
    "offAbsences": [
@@ -957,6 +988,11 @@
    "offAbsences": [
     {
      "tier": "titulaire",
+     "pos": "tight end titulaire (Pat Freiermuth, genou)",
+     "gp": 14
+    },
+    {
+     "tier": "titulaire",
      "pos": "garde gauche titulaire (Mason McCormick, cheville)",
      "lane": "line",
      "gp": 9
@@ -987,20 +1023,6 @@
    "qbReplacementTier": "standard",
    "qbReplacementName": "Cooper Rush",
    "qbReplacementStarts": 17,
-   "watch": [
-    {
-     "name": "Pat Freiermuth",
-     "pos": "tight end",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    },
-    {
-     "name": "Nick Herbig",
-     "pos": "edge rusher",
-     "etat": "incertain pour le match",
-     "why": "côtes"
-    }
-   ],
    "injReport": "final",
    "injWeek": 16
   },
@@ -1337,17 +1359,18 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "safety titulaire (Andrew Wingard, IR)",
-     "gp": 7
-    },
-    {
-     "tier": "titulaire",
      "pos": "cornerback titulaire (Will Johnson, IR)",
      "lane": "pass",
      "gp": 2
     }
    ],
    "watch": [
+    {
+     "name": "Andrew Wingard",
+     "pos": "safety",
+     "etat": "incertain pour le match",
+     "why": "coude"
+    },
     {
      "name": "Cody Simon",
      "pos": "linebacker",
@@ -1412,6 +1435,12 @@
      "pos": "quarterback",
      "etat": "incertain pour le match",
      "why": "poitrine"
+    },
+    {
+     "name": "Christian Gonzalez",
+     "pos": "cornerback",
+     "etat": "incertain pour le match",
+     "why": "maladie"
     }
    ],
    "injReport": "final",
@@ -1449,24 +1478,6 @@
      "pos": "garde droit titulaire (TJ Bass, IR)",
      "lane": "line",
      "gp": 7
-    }
-   ],
-   "injReport": "final",
-   "injWeek": 16
-  },
-  "New York Jets": {
-   "watch": [
-    {
-     "name": "Dylan Parham",
-     "pos": "garde gauche",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    },
-    {
-     "name": "David Bailey",
-     "pos": "edge rusher",
-     "etat": "incertain pour le match",
-     "why": "ischio-jambiers"
     }
    ],
    "injReport": "final",
@@ -4891,7 +4902,7 @@
    "pAway": 0.5259,
    "expHome": 20,
    "expAway": 21,
-   "computedAt": "2026-12-27T04:21:35Z",
+   "computedAt": "2026-12-27T12:40:36Z",
    "spread": -0.9,
    "frozen": false
   },
@@ -4900,12 +4911,12 @@
    "home": "Baltimore Ravens",
    "away": "Cleveland Browns",
    "kickoff": "2026-12-27T18:00:00Z",
-   "pHome": 0.5084,
-   "pAway": 0.4876,
+   "pHome": 0.4976,
+   "pAway": 0.4984,
    "expHome": 23,
-   "expAway": 22,
-   "computedAt": "2026-12-27T04:21:35Z",
-   "spread": 0.33,
+   "expAway": 23,
+   "computedAt": "2026-12-27T12:40:36Z",
+   "spread": -0.01,
    "frozen": false
   },
   "2026_16_LAC_MIA": {
@@ -4917,7 +4928,7 @@
    "pAway": 0.6369,
    "expHome": 16,
    "expAway": 21,
-   "computedAt": "2026-12-27T04:21:35Z",
+   "computedAt": "2026-12-27T12:40:36Z",
    "spread": -4.57,
    "frozen": false
   },
@@ -4926,12 +4937,12 @@
    "home": "New Orleans Saints",
    "away": "Arizona Cardinals",
    "kickoff": "2026-12-27T18:00:00Z",
-   "pHome": 0.7317,
-   "pAway": 0.2643,
-   "expHome": 27,
+   "pHome": 0.7236,
+   "pAway": 0.2724,
+   "expHome": 26,
    "expAway": 19,
-   "computedAt": "2026-12-27T04:21:35Z",
-   "spread": 8.03,
+   "computedAt": "2026-12-27T12:40:36Z",
+   "spread": 7.71,
    "frozen": false
   },
   "2026_16_NE_NYJ": {
@@ -4939,12 +4950,12 @@
    "home": "New York Jets",
    "away": "New England Patriots",
    "kickoff": "2026-12-27T18:00:00Z",
-   "pHome": 0.5919,
-   "pAway": 0.4041,
-   "expHome": 22,
+   "pHome": 0.5757,
+   "pAway": 0.4203,
+   "expHome": 21,
    "expAway": 19,
-   "computedAt": "2026-12-27T04:21:35Z",
-   "spread": 3.06,
+   "computedAt": "2026-12-27T12:40:36Z",
+   "spread": 2.52,
    "frozen": false
   },
   "2026_16_CAR_PIT": {
@@ -4952,12 +4963,12 @@
    "home": "Pittsburgh Steelers",
    "away": "Carolina Panthers",
    "kickoff": "2026-12-27T18:00:00Z",
-   "pHome": 0.5305,
-   "pAway": 0.4655,
-   "expHome": 24,
+   "pHome": 0.4974,
+   "pAway": 0.4986,
+   "expHome": 23,
    "expAway": 23,
-   "computedAt": "2026-12-27T04:21:35Z",
-   "spread": 1.05,
+   "computedAt": "2026-12-27T12:40:36Z",
+   "spread": -0.02,
    "frozen": false
   },
   "2026_16_TEN_LV": {
@@ -4969,7 +4980,7 @@
    "pAway": 0.4502,
    "expHome": 26,
    "expAway": 24,
-   "computedAt": "2026-12-27T04:21:35Z",
+   "computedAt": "2026-12-27T12:40:36Z",
    "spread": 1.54,
    "frozen": false
   },
@@ -4982,7 +4993,7 @@
    "pAway": 0.3873,
    "expHome": 24,
    "expAway": 20,
-   "computedAt": "2026-12-27T04:21:35Z",
+   "computedAt": "2026-12-27T12:40:36Z",
    "spread": 3.61,
    "frozen": false
   },
@@ -4995,7 +5006,7 @@
    "pAway": 0.6964,
    "expHome": 24,
    "expAway": 30,
-   "computedAt": "2026-12-27T04:21:35Z",
+   "computedAt": "2026-12-27T12:40:36Z",
    "spread": -6.68,
    "frozen": false
   },
@@ -5004,12 +5015,12 @@
    "home": "Detroit Lions",
    "away": "New York Giants",
    "kickoff": "2026-12-29T01:15:00Z",
-   "pHome": 0.7028,
-   "pAway": 0.2932,
-   "expHome": 28,
-   "expAway": 21,
-   "computedAt": "2026-12-27T04:21:35Z",
-   "spread": 6.92,
+   "pHome": 0.7573,
+   "pAway": 0.2387,
+   "expHome": 29,
+   "expAway": 20,
+   "computedAt": "2026-12-27T12:40:36Z",
+   "spread": 9.05,
    "frozen": false
   }
  }
