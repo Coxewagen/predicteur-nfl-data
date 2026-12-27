@@ -4904,7 +4904,7 @@
    "expAway": 21,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": -0.9,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_CLE_BAL": {
    "week": 16,
@@ -4917,7 +4917,7 @@
    "expAway": 23,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": -0.01,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_LAC_MIA": {
    "week": 16,
@@ -4930,7 +4930,7 @@
    "expAway": 21,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": -4.57,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_ARI_NO": {
    "week": 16,
@@ -4943,7 +4943,7 @@
    "expAway": 19,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": 7.71,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_NE_NYJ": {
    "week": 16,
@@ -4956,7 +4956,7 @@
    "expAway": 19,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": 2.52,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_CAR_PIT": {
    "week": 16,
@@ -4969,7 +4969,7 @@
    "expAway": 23,
    "computedAt": "2026-12-27T12:40:36Z",
    "spread": -0.02,
-   "frozen": false
+   "frozen": true
   },
   "2026_16_TEN_LV": {
    "week": 16,
@@ -4980,7 +4980,7 @@
    "pAway": 0.4502,
    "expHome": 26,
    "expAway": 24,
-   "computedAt": "2026-12-27T12:40:36Z",
+   "computedAt": "2026-12-27T19:26:17Z",
    "spread": 1.54,
    "frozen": false
   },
@@ -4993,7 +4993,7 @@
    "pAway": 0.3873,
    "expHome": 24,
    "expAway": 20,
-   "computedAt": "2026-12-27T12:40:36Z",
+   "computedAt": "2026-12-27T19:26:17Z",
    "spread": 3.61,
    "frozen": false
   },
@@ -5006,7 +5006,7 @@
    "pAway": 0.6964,
    "expHome": 24,
    "expAway": 30,
-   "computedAt": "2026-12-27T12:40:36Z",
+   "computedAt": "2026-12-27T19:26:17Z",
    "spread": -6.68,
    "frozen": false
   },
@@ -5019,7 +5019,7 @@
    "pAway": 0.2387,
    "expHome": 29,
    "expAway": 20,
-   "computedAt": "2026-12-27T12:40:36Z",
+   "computedAt": "2026-12-27T19:26:17Z",
    "spread": 9.05,
    "frozen": false
   }
