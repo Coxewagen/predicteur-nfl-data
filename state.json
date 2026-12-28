@@ -1132,27 +1132,7 @@
      "gp": 9
     }
    ],
-   "watch": [
-    {
-     "name": "Daniel Faalele",
-     "pos": "garde gauche",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    },
-    {
-     "name": "Antonio Johnson",
-     "pos": "safety",
-     "etat": "entraînement limité",
-     "why": "épaule"
-    },
-    {
-     "name": "Travis Hunter",
-     "pos": "receveur",
-     "etat": "incertain pour le match",
-     "why": "pouce"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 16
   },
   "Arizona Cardinals": {
@@ -1272,7 +1252,7 @@
      "gp": 7
     }
    ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 16
   }
  },
@@ -4824,7 +4804,10 @@
    "expAway": 30,
    "computedAt": "2026-12-28T00:34:30Z",
    "spread": -6.68,
-   "frozen": false
+   "frozen": true,
+   "homeScore": 24,
+   "awayScore": 30,
+   "correct": true
   },
   "2026_16_NYG_DET": {
    "week": 16,
@@ -4835,7 +4818,7 @@
    "pAway": 0.2387,
    "expHome": 29,
    "expAway": 20,
-   "computedAt": "2026-12-28T00:34:30Z",
+   "computedAt": "2026-12-28T10:51:22Z",
    "spread": 9.05,
    "frozen": false
   }
