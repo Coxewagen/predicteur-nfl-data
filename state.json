@@ -263,7 +263,7 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Thomas Harper, cheville)",
+     "pos": "cornerback titulaire (Thomas Harper, cheville, rapport précédent)",
      "lane": "pass",
      "gp": 2
     },
@@ -288,7 +288,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "ailier droit titulaire (Blake Miller, genou)",
+     "pos": "ailier droit titulaire (Blake Miller, genou, rapport précédent)",
      "lane": "line",
      "gp": 12
     },
@@ -305,27 +305,7 @@
      "gp": 2
     }
    ],
-   "watch": [
-    {
-     "name": "Amon-Ra St. Brown",
-     "pos": "receveur",
-     "etat": "incertain pour le match",
-     "why": "côtes"
-    },
-    {
-     "name": "Isiah Pacheco",
-     "pos": "coureur",
-     "etat": "incertain pour le match",
-     "why": "cheville"
-    },
-    {
-     "name": "Devin Cochran",
-     "pos": "ailier gauche",
-     "etat": "incertain pour le match",
-     "why": "genou"
-    }
-   ],
-   "injReport": "final",
+   "injReport": "provisoire",
    "injWeek": 16
   },
   "Green Bay Packers": {
@@ -705,7 +685,7 @@
    "offAbsences": [
     {
      "tier": "titulaire",
-     "pos": "receveur titulaire (Darnell Mooney, genou)",
+     "pos": "receveur titulaire (Darnell Mooney, genou, rapport précédent)",
      "lane": "pass",
      "gp": 13
     },
@@ -717,7 +697,7 @@
     },
     {
      "tier": "titulaire",
-     "pos": "garde gauche titulaire (Jon Runyan, genou)",
+     "pos": "garde gauche titulaire (Jon Runyan, genou, rapport précédent)",
      "lane": "line",
      "gp": 14
     },
@@ -731,13 +711,13 @@
    "defAbsences": [
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Paulson Adebo, épaule)",
+     "pos": "cornerback titulaire (Paulson Adebo, épaule, rapport précédent)",
      "lane": "pass",
      "gp": 7
     },
     {
      "tier": "titulaire",
-     "pos": "cornerback titulaire (Deonte Banks, commotion)",
+     "pos": "cornerback titulaire (Deonte Banks, commotion, rapport précédent)",
      "lane": "pass",
      "gp": 12
     },
@@ -777,8 +757,8 @@
    "qbWhy": "IR",
    "qbReplacementTier": "standard",
    "qbReplacementName": "J.J. McCarthy",
-   "qbReplacementStarts": 18,
-   "injReport": "final",
+   "qbReplacementStarts": 19,
+   "injReport": "provisoire",
    "injWeek": 16
   },
   "New York Jets": {
@@ -4820,6 +4800,217 @@
    "expAway": 20,
    "computedAt": "2026-12-28T21:58:35Z",
    "spread": 9.05,
+   "frozen": true,
+   "homeScore": 17,
+   "awayScore": 10,
+   "correct": true
+  },
+  "2026_17_BAL_CIN": {
+   "week": 17,
+   "home": "Cincinnati Bengals",
+   "away": "Baltimore Ravens",
+   "kickoff": "2027-01-01T01:15:00Z",
+   "pHome": 0.83,
+   "pAway": 0.166,
+   "expHome": 34,
+   "expAway": 21,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 12.37,
+   "frozen": false
+  },
+  "2026_17_WAS_JAX": {
+   "week": 17,
+   "home": "Jacksonville Jaguars",
+   "away": "Washington Commanders",
+   "kickoff": "2027-01-02T21:30:00Z",
+   "pHome": 0.7952,
+   "pAway": 0.2008,
+   "expHome": 27,
+   "expAway": 17,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 10.7,
+   "frozen": false
+  },
+  "2026_17_KC_LAC": {
+   "week": 17,
+   "home": "Los Angeles Chargers",
+   "away": "Kansas City Chiefs",
+   "kickoff": "2027-01-03T01:00:00Z",
+   "pHome": 0.275,
+   "pAway": 0.721,
+   "expHome": 17,
+   "expAway": 24,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -7.61,
+   "frozen": false
+  },
+  "2026_17_NO_ATL": {
+   "week": 17,
+   "home": "Atlanta Falcons",
+   "away": "New Orleans Saints",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.4117,
+   "pAway": 0.5843,
+   "expHome": 20,
+   "expAway": 22,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -2.8,
+   "frozen": false
+  },
+  "2026_17_SEA_CAR": {
+   "week": 17,
+   "home": "Carolina Panthers",
+   "away": "Seattle Seahawks",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.3829,
+   "pAway": 0.6131,
+   "expHome": 23,
+   "expAway": 26,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -3.76,
+   "frozen": false
+  },
+  "2026_17_IND_CLE": {
+   "week": 17,
+   "home": "Cleveland Browns",
+   "away": "Indianapolis Colts",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.6424,
+   "pAway": 0.3536,
+   "expHome": 25,
+   "expAway": 20,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 4.76,
+   "frozen": false
+  },
+  "2026_17_NYG_DAL": {
+   "week": 17,
+   "home": "Dallas Cowboys",
+   "away": "New York Giants",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.6859,
+   "pAway": 0.3101,
+   "expHome": 30,
+   "expAway": 24,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 6.3,
+   "frozen": false
+  },
+  "2026_17_BUF_MIA": {
+   "week": 17,
+   "home": "Miami Dolphins",
+   "away": "Buffalo Bills",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.1108,
+   "pAway": 0.8852,
+   "expHome": 16,
+   "expAway": 32,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -15.59,
+   "frozen": false
+  },
+  "2026_17_MIN_NYJ": {
+   "week": 17,
+   "home": "New York Jets",
+   "away": "Minnesota Vikings",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.5214,
+   "pAway": 0.4746,
+   "expHome": 19,
+   "expAway": 18,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 0.75,
+   "frozen": false
+  },
+  "2026_17_LA_TB": {
+   "week": 17,
+   "home": "Tampa Bay Buccaneers",
+   "away": "Los Angeles Rams",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.3937,
+   "pAway": 0.6023,
+   "expHome": 19,
+   "expAway": 22,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -3.4,
+   "frozen": false
+  },
+  "2026_17_PIT_TEN": {
+   "week": 17,
+   "home": "Tennessee Titans",
+   "away": "Pittsburgh Steelers",
+   "kickoff": "2027-01-03T18:00:00Z",
+   "pHome": 0.4811,
+   "pAway": 0.5149,
+   "expHome": 18,
+   "expAway": 19,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -0.54,
+   "frozen": false
+  },
+  "2026_17_LV_ARI": {
+   "week": 17,
+   "home": "Arizona Cardinals",
+   "away": "Las Vegas Raiders",
+   "kickoff": "2027-01-03T21:05:00Z",
+   "pHome": 0.4216,
+   "pAway": 0.5744,
+   "expHome": 23,
+   "expAway": 26,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -2.48,
+   "frozen": false
+  },
+  "2026_17_DET_CHI": {
+   "week": 17,
+   "home": "Chicago Bears",
+   "away": "Detroit Lions",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "pHome": 0.6106,
+   "pAway": 0.3854,
+   "expHome": 28,
+   "expAway": 24,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 3.68,
+   "frozen": false
+  },
+  "2026_17_PHI_SF": {
+   "week": 17,
+   "home": "San Francisco 49ers",
+   "away": "Philadelphia Eagles",
+   "kickoff": "2027-01-03T21:25:00Z",
+   "pHome": 0.8953,
+   "pAway": 0.1007,
+   "expHome": 31,
+   "expAway": 15,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 16.28,
+   "frozen": false
+  },
+  "2026_17_DEN_NE": {
+   "week": 17,
+   "home": "New England Patriots",
+   "away": "Denver Broncos",
+   "kickoff": "2027-01-04T01:20:00Z",
+   "pHome": 0.4116,
+   "pAway": 0.5844,
+   "expHome": 20,
+   "expAway": 23,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": -2.81,
+   "frozen": false
+  },
+  "2026_17_HOU_GB": {
+   "week": 17,
+   "home": "Green Bay Packers",
+   "away": "Houston Texans",
+   "kickoff": "2027-01-05T01:15:00Z",
+   "pHome": 0.5125,
+   "pAway": 0.4835,
+   "expHome": 23,
+   "expAway": 23,
+   "computedAt": "2026-12-29T05:56:32Z",
+   "spread": 0.47,
    "frozen": false
   }
  }
