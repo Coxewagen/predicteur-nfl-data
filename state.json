@@ -1043,6 +1043,11 @@
    ],
    "defAbsences": [
     {
+     "tier": "titulaire",
+     "pos": "safety titulaire (Marcus Epps, IR)",
+     "gp": 10
+    },
+    {
      "tier": "elite",
      "pos": "edge rusher titulaire (Jonathan Greenard, IR)",
      "lane": "pass",
@@ -1091,12 +1096,6 @@
      "pos": "ailier gauche",
      "etat": "absent à l’entraînement",
      "why": "genou"
-    },
-    {
-     "name": "Marcus Epps",
-     "pos": "safety",
-     "etat": "absent à l’entraînement",
-     "why": "épaule"
     },
     {
      "name": "DeVonta Smith",
@@ -1229,12 +1228,6 @@
      "pos": "ailier droit",
      "etat": "entraînement limité",
      "why": "genou"
-    },
-    {
-     "name": "Derick Hall",
-     "pos": "edge rusher",
-     "etat": "entraînement limité",
-     "why": "épaule"
     }
    ],
    "injReport": "provisoire",
@@ -1654,14 +1647,12 @@
      "pos": "receveur titulaire (Alec Pierce, IR)",
      "lane": "pass",
      "gp": 2
-    }
-   ],
-   "watch": [
+    },
     {
-     "name": "Bernhard Raimann",
-     "pos": "ailier gauche",
-     "etat": "absent à l’entraînement",
-     "why": "hanche"
+     "tier": "elite",
+     "pos": "ailier gauche titulaire (Bernhard Raimann, IR)",
+     "lane": "line",
+     "gp": 14
     }
    ],
    "injReport": "provisoire",
@@ -1954,6 +1945,12 @@
      "pos": "cornerback titulaire (DaRon Bland, IR)",
      "lane": "pass",
      "gp": 10
+    },
+    {
+     "tier": "titulaire",
+     "pos": "cornerback titulaire (Shavon Revel Jr., IR)",
+     "lane": "pass",
+     "gp": 11
     }
    ],
    "offAbsences": [
@@ -1993,12 +1990,6 @@
      "pos": "ailier gauche",
      "etat": "entraînement limité",
      "why": "épaule"
-    },
-    {
-     "name": "Shavon Revel Jr.",
-     "pos": "cornerback",
-     "etat": "absent à l’entraînement",
-     "why": "cheville"
     }
    ],
    "injReport": "provisoire",
@@ -5599,7 +5590,7 @@
    "pAway": 0.2242,
    "expHome": 26,
    "expAway": 16,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 9.66,
    "frozen": false
   },
@@ -5612,7 +5603,7 @@
    "pAway": 0.6949,
    "expHome": 17,
    "expAway": 24,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -6.63,
    "frozen": false
   },
@@ -5625,7 +5616,7 @@
    "pAway": 0.4893,
    "expHome": 23,
    "expAway": 23,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 0.28,
    "frozen": false
   },
@@ -5638,7 +5629,7 @@
    "pAway": 0.6183,
    "expHome": 23,
    "expAway": 27,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -3.94,
    "frozen": false
   },
@@ -5647,12 +5638,12 @@
    "home": "Cleveland Browns",
    "away": "Indianapolis Colts",
    "kickoff": "2027-01-03T18:00:00Z",
-   "pHome": 0.6003,
-   "pAway": 0.3957,
+   "pHome": 0.662,
+   "pAway": 0.334,
    "expHome": 24,
-   "expAway": 21,
-   "computedAt": "2027-01-01T14:30:43Z",
-   "spread": 3.33,
+   "expAway": 18,
+   "computedAt": "2027-01-01T21:34:49Z",
+   "spread": 5.44,
    "frozen": false
   },
   "2026_17_NYG_DAL": {
@@ -5660,12 +5651,12 @@
    "home": "Dallas Cowboys",
    "away": "New York Giants",
    "kickoff": "2027-01-03T18:00:00Z",
-   "pHome": 0.6859,
-   "pAway": 0.3101,
+   "pHome": 0.6728,
+   "pAway": 0.3232,
    "expHome": 30,
-   "expAway": 24,
-   "computedAt": "2027-01-01T14:30:43Z",
-   "spread": 6.3,
+   "expAway": 25,
+   "computedAt": "2027-01-01T21:34:49Z",
+   "spread": 5.83,
    "frozen": false
   },
   "2026_17_BUF_MIA": {
@@ -5677,7 +5668,7 @@
    "pAway": 0.8915,
    "expHome": 16,
    "expAway": 32,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -16.02,
    "frozen": false
   },
@@ -5690,7 +5681,7 @@
    "pAway": 0.4746,
    "expHome": 19,
    "expAway": 18,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 0.75,
    "frozen": false
   },
@@ -5703,7 +5694,7 @@
    "pAway": 0.6077,
    "expHome": 19,
    "expAway": 22,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -3.58,
    "frozen": false
   },
@@ -5716,7 +5707,7 @@
    "pAway": 0.5249,
    "expHome": 18,
    "expAway": 19,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -0.87,
    "frozen": false
   },
@@ -5729,7 +5720,7 @@
    "pAway": 0.5579,
    "expHome": 23,
    "expAway": 25,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -1.94,
    "frozen": false
   },
@@ -5742,7 +5733,7 @@
    "pAway": 0.4052,
    "expHome": 28,
    "expAway": 25,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 3.02,
    "frozen": false
   },
@@ -5755,7 +5746,7 @@
    "pAway": 0.1058,
    "expHome": 31,
    "expAway": 15,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 15.93,
    "frozen": false
   },
@@ -5768,7 +5759,7 @@
    "pAway": 0.5844,
    "expHome": 20,
    "expAway": 23,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": -2.81,
    "frozen": false
   },
@@ -5781,7 +5772,7 @@
    "pAway": 0.4933,
    "expHome": 23,
    "expAway": 23,
-   "computedAt": "2027-01-01T14:30:43Z",
+   "computedAt": "2027-01-01T21:34:49Z",
    "spread": 0.15,
    "frozen": false
   }
